@@ -1,0 +1,34 @@
+[
+  {
+    "id": "PRS-TEST-section-1",
+    "title": "Document Title: PRS Security Requirements",
+    "heading_level": 1,
+    "page_start": null,
+    "page_end": null,
+    "order": 0
+  },
+  {
+    "id": "PRS-TEST-section-2",
+    "title": "Chapter 1: Access Control",
+    "heading_level": 1,
+    "page_start": null,
+    "page_end": null,
+    "order": 1
+  },
+  {
+    "id": "PRS-TEST-section-3",
+    "title": "Chapter 2: Data Protection",
+    "heading_level": 1,
+    "page_start": null,
+    "page_end": null,
+    "order": 2
+  },
+  {
+    "id": "PRS-TEST-section-4",
+    "title": "Chapter 3: Logging and Monitoring",
+    "heading_level": 1,
+    "page_start": null,
+    "page_end": null,
+    "order": 3
+  }
+]

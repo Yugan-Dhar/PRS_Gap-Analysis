@@ -1,0 +1,18 @@
+{
+  "standard": {
+    "code": "ITSAR_IP_ROUTER",
+    "name": "Indian Telecom Security Assurance Requirements - IP Router",
+    "family": "telecom",
+    "description": "Normalized ITSAR repository for IP Router"
+  },
+  "versions": [
+    {
+      "standard_code": "ITSAR_IP_ROUTER",
+      "version": "2.0.0",
+      "source_format": "markdown",
+      "source_path": "data\\standards\\itsar\\sources\\itsar_ip_router.md",
+      "release_date": "2025-12-01",
+      "is_active": true
+    }
+  ]
+}

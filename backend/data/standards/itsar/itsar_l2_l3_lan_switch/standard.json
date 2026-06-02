@@ -1,0 +1,18 @@
+{
+  "standard": {
+    "code": "ITSAR_L2_L3_LAN_SWITCH",
+    "name": "Indian Telecom Security Assurance Requirements - L2 and (or) L3 LAN Switch",
+    "family": "telecom",
+    "description": "Normalized ITSAR repository for L2 and L3 LAN Switch"
+  },
+  "versions": [
+    {
+      "standard_code": "ITSAR_L2_L3_LAN_SWITCH",
+      "version": "1.0.0",
+      "source_format": "markdown",
+      "source_path": "backend\\data\\standards\\itsar\\sources\\itsar_l2_l3_lan_switch.md",
+      "release_date": null,
+      "is_active": true
+    }
+  ]
+}

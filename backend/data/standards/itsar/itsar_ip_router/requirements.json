@@ -1,0 +1,2542 @@
+[
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.1",
+    "title": "Authentication for Product Management and Maintenance interfaces",
+    "body": "IP Router shall support mutual authentication of entities on management interfaces. The \nauthentication mechanism can rely on the management protocols used for the interface or \nother means.  \nSecure cryptographic controls prescribed in Table 1 of the latest document \u201cIndian \nTelecommunication Security Assurance Requirements (ITSAR) for Cryptographic Controls\u201d \nshall only be used for IP Router management and maintenance.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.4.1"
+      }
+    ],
+    "page_start": 18,
+    "page_end": 18
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.2",
+    "title": "Management Traffic Protection",
+    "body": "IP Router management traffic (information exchanged during interactions with OAM) shall \nbe protected strictly using secure cryptographic controls prescribed in Table 1 of the latest \ndocument \u201cIndian Telecommunication Security Assurance Requirements (ITSAR) for \nCryptographic Controls\u201d only.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.2.4"
+      }
+    ],
+    "page_start": 18,
+    "page_end": 18
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.3",
+    "title": "Role-Based access control policy",
+    "body": "The IP Router shall support Role Based Access Control (RBAC). A role-based access control \nsystem shall use a set of controls which determines how users interact with domains and \nresources. The domains could be Fault Management (FM), Performance Management (PM), \nSystem Admin, etc. The RBAC system shall control how users or groups of users are allowed \naccess to the various domains and what type of operation they can perform, i.e. the specific \noperation command or command group (e.g. View, Modify, Execute). \n \nThe IP Router shall support RBAC with minimum of 3 user roles, in particular, for OAM \nprivilege management for network product\n\nITSAR No: ITSAR201012512                                                                                     Page 19 of 83 \n \n Management and Maintenance, including authorization of the operation for configuration \ndata and software via the network product console interface. The RBAC shall be applicable to \nAPI users also.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.4.6.2"
+      }
+    ],
+    "page_start": 18,
+    "page_end": 19
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.4",
+    "title": "User Authentication \u2013 Local/Remote",
+    "body": "The various user and machine accounts on a system shall be protected from misuse.  To this \nend, an authentication attribute shall be used, which, when combined with the username, shall \nenable unambiguous authentication and identification of the authorized user. \nAuthentication attributes include: \n\u2756 Cryptographic keys \n\u2756 Token \n\u2756 Passwords \nThis means that authentication based on a parameter that can be spoofed (e.g. phone \nnumbers, public IP addresses, or VPN membership) shall not be permitted. Exceptions are \nattributes that cannot be faked or spoofed by an attacker. \nMinimum two of the above Authentication attributes shall be mandatorily combined for \nprotecting all the accounts from misuse. An exception to this requirement is local access and \nmachine accounts where at least one authentication attribute shall be supported",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.4.2.1"
+      }
+    ],
+    "page_start": 19,
+    "page_end": 19
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.5",
+    "title": "Remote login restrictions for privileged users",
+    "body": "Direct Login to IP Routers as root or equivalent highest privileged user shall be limited to \nthe system console only. Root user shall not be allowed to login to IP Router remotely. \n \nThis remote root user access restriction is also applicable to application software\u2019s / tools \nsuch as TeamViewer, desktop sharing which provide remote access to the IP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.6"
+      }
+    ],
+    "page_start": 19,
+    "page_end": 19
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.6",
+    "title": "Authorization Policy",
+    "body": "The authorizations for accounts and applications shall be reduced to the minimum required \nfor the tasks they have to perform. \n \nAuthorizations to IP Router shall be restricted to a level in which a user can only access data\n\nITSAR No: ITSAR201012512                                                                                     Page 20 of 83 \n \nand use functions that he needs in the course of his work. Suitable authorizations shall also be \nassigned for access to files that are components of the operating system or of applications or \nthat are generated by the same (e.g. configuration and logging files). \n \nAlongside access to data, execution of applications and components shall also take place with \nrights that are as low as possible. Applications should not be executed with administrator or \nsystem rights.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.6.1"
+      }
+    ],
+    "page_start": 19,
+    "page_end": 20
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-1-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-1",
+    "clause_id": "2.1.7",
+    "title": "Unambiguous identification of the user & group accounts removal",
+    "body": "Users shall be identified unambiguously by the IP Router. IP Router shall support the \nassignment of individual accounts per user, where the user could be a person, or, for Machine \nAccounts, an application, or a system. IP Router shall not enable the use of group accounts or \ngroup credentials, or sharing of the same account between several users.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.1.2"
+      }
+    ],
+    "page_start": 20,
+    "page_end": 20
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.1",
+    "title": "Authentication Policy",
+    "body": "The usage of a system function without successful authentication, on the basis of the user \nidentity and at least two authentication attributes shall be prevented. For machine accounts \nand local access one authentication attribute will be sufficient. System functions comprise, for \nexample network services (like Secure Shell (SSH), Secure File Transfer Protocol (SFTP), Web \nservices), local access via a management console, local usage of operating system and \napplications. This requirement shall also be applied to accounts that are only used for \ncommunication between systems.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.4.1.1"
+      }
+    ],
+    "page_start": 20,
+    "page_end": 20
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.2",
+    "title": "Authentication Support \u2013 External",
+    "body": "If the IP Router supports external authentication mechanism such as AAA server (for \nauthentication, authorization, and accounting services), then the communication between IP \nRouter and the external authentication entity shall be protected using the authentication and \nrelated service protocols built strictly using the Secure cryptographic controls prescribed in \nTable 1 of the latest document \u201cITSAR for Cryptographic Controls\u201d only.\n\nITSAR No: ITSAR201012512                                                                                     Page 21 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 20,
+    "page_end": 21
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.3",
+    "title": "Protection against brute force and dictionary attacks",
+    "body": "Protection against brute force and dictionary attacks that hinder authentication attribute \n(i.e. password) guessing shall be implemented. \nBrute force and dictionary attacks aim to use automated guessing to ascertain passwords for \nuser and machine accounts.  \nVarious measures or a combination of the following measures shall be taken to prevent this.  \ni) \nUsing the timer delay (this delay could be the same or increased depending the \noperator's policy for each attempt) for each newly entered password input \nfollowing an incorrect entry (\"tar pit\").  \nii) \nBlocking an account following a specified number of incorrect attempts. However, \nit has to be taken into account that this solution needs a process for unlocking as an \nattacker can force this to deactivate accounts and make them unusable.  \niii) \nUsing CAPTCHA to prevent automated attempts (often used for Web applications). \niv) \nUsing a password blacklist to prevent vulnerable passwords. \n \nIn order to achieve higher security, two or more of the measures indicated above shall be \nmandatorily supported by IP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.4.3.3"
+      }
+    ],
+    "page_start": 21,
+    "page_end": 21
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.4",
+    "title": "Enforce Strong Password",
+    "body": "a) The configuration setting shall be such that IP Router shall only accept passwords \nthat comply with the following complexity criteria: \n \ni) Absolute minimum length of 8 characters (shorter lengths shall be rejected \nby the IP Router). It shall not be possible to set this absolute minimum length to \na lower value by configuration. \nii) Password shall mandatorily comprise all the following four categories of \n             characters: \n1) At least 1 uppercase character (A-Z) \n2) At least 1 lowercase character (a-z) \n3) At least 1 digit (0-9) \n4) At least 1 special character (e.g., @;!$.) \n \nb) The minimum length of characters in the passwords and the set of allowable special \ncharacters shall be configurable by the operator. The special characters may be \ncategorized in sets according to their Unicode category. \nc)  If a central system is used for user authentication password policy, then additional \nassurance shall be provided that the central system enforces the same password\n\nITSAR No: ITSAR201012512                                                                                     Page 22 of 83 \n \ncomplexity rules as laid down for the local system in this sub-clause. \nd) If a central system is not used for user authentication, the assurance on password \ncomplexity rules shall be performed on the IP Router. \ne)  When a user is changing a password or entering a new password, IP Router/central \nsystem shall check and ensure that it meets the password requirements. Above \nrequirements shall be applicable for all passwords used (e.g., application-level, OS-level, \netc.). \nf) Passwords shall not be stored in clear text in the system; passwords shall be salted \nand hashed.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.3.1"
+      }
+    ],
+    "page_start": 21,
+    "page_end": 22
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.5",
+    "title": "Inactive Session Timeout",
+    "body": "An OAM user interactive session shall be terminated automatically after a specified period of \ninactivity. It shall be possible to configure an inactivity time-out period. IP Router shall \nmonitor inactive sessions of administrative login users and initiate session locking \nmechanism based on pre-configured timers. Unlocking the session shall be permissible only \nby user authentication. If the inactivity period further continues for a defined period, \nsession/user ID timeout must occur after this inactivity.  Re-authentication of the OAM user \nshall be repeated following any period of inactivity lasting 15 minutes or longer.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.5.2"
+      }
+    ],
+    "page_start": 22,
+    "page_end": 22
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.6",
+    "title": "Password Changes",
+    "body": "If a password is used as an authentication attribute, then the system shall offer a function \nthat enables a user to change his password at any time. When an external centralized \nsystem for user authentication is used; it shall be possible to implement this function on \nthis system.  \nPassword change shall be enforced after initial login (after successful authentication). \nIP Router shall enforce password change based on password management policy. In \nparticular, the system shall enforce password expiry. IP Router shall support a configurable \nperiod for expiry of passwords.  \nPreviously used passwords shall not be allowed up to a certain number (Password History). \nThe number of disallowed previously used passwords shall be: \na. Configurable; \nb. Greater than 0; \nc. And its minimum value shall be 3. This means that the IP Router shall store at \nleast the three previously set passwords. The maximum number of passwords \nthat the IP Router can store for each user is up to the manufacturer. \nWhen a password is about to expire, a password expiry notification shall be provided to the\n\nITSAR No: ITSAR201012512                                                                                     Page 23 of 83 \n \nuser. \nAbove requirements shall be applicable for all passwords used (e.g., application-level, OS level, \netc.). An exception to this requirement is machine accounts. \nIP Router shall have an in-built mechanism to support this requirement. If a central system is \nused for user authentication password policy, then additional assurance shall be provided that \nthe central system enforces the same password change policies as laid down for the local \nsystem in this subclause. \nAnd if a central system is not used for user authentication, the assurance on password \nchanges rules shall be performed on the IP Router. \nThe minimum password age shall be set as one day i.e., recycling or flipping of passwords \nto immediate return to favourite password is not possible. \nThe password shall be changed (need not be automatic) based on key events including, not \nlimited to \n\u2022 Indication of compromise (IoC) \n\u2022 Change of user roles \n\u2022 When a user leaves the organization",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.3.2"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "CIS_Benchmarks_Password_Policy_Guide_v21.12"
+      }
+    ],
+    "page_start": 22,
+    "page_end": 23
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.7",
+    "title": "Protected Authentication feedback",
+    "body": "The Authentication attributes shall not be displayed in such a way that it could be seen and \nmisused by a casual local observer. Typically, the individual characters of the password are \nreplaced by a character such as \"*\". \n \nThis requirement shall be applicable for all authentication attributes used (e.g. application-\nlevel, OS-level, etc.). An exception to this requirement is machine accounts",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.4.3.4"
+      }
+    ],
+    "page_start": 23,
+    "page_end": 23
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.8",
+    "title": "Removal of predefined or default authentication attributes",
+    "body": "Predefined or default authentication attributes shall be deleted or disabled. \n \nNormally, authentication attributes such as password or cryptographic keys will be \npreconfigured from producer, Original Equipment Manufacturer (OEM) or developer of a \nsystem. Such authentication attributes shall be changed by automatically forcing a user to \nchange it on   first time login to the system or the OEM provides instructions on how to \nmanually change it. \n \n\n\nITSAR No: ITSAR201012512                                                                                     Page 24 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 5.2.3.4.2.3"
+      }
+    ],
+    "page_start": 23,
+    "page_end": 24
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.9",
+    "title": "Logout Function",
+    "body": "The IP Router shall have a function that allows a signed-in user to logout at any time. All \nprocesses under the logged-in user ID shall be terminated on logout. IP Router shall be able to \ncontinue to operate without interactive sessions. \nOnly for debugging purposes, processes under a logged-in user ID may be allowed to continue \nto run after detaching the interactive session.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.5.1"
+      }
+    ],
+    "page_start": 24,
+    "page_end": 24
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.10",
+    "title": "Policy regarding consecutive failed login attempts",
+    "body": "a) The maximum permissible number of consecutive failed user account login attempts shall \nbe configurable by the operator. The definition of the default value set at manufacturing time \nfor the maximum number of failed user account login attempts shall be less than or equal to \n8, typically 5. After the maximum permissible number of consecutive failed user account login \nattempts is exceeded by a user, there shall be a block delay in allowing the user to attempt \nlogin again. This block delay and the capability to set the period of the block delay, e.g., double \nthe delay, or 5 minutes delay, or 10 minutes delay, after each login failure should be \nconfigurable by the operator. The default value set at manufacturing time for this delay shall \nbe greater than or equal to 5 sec. \nb) If supported, infinite (permanent) locking of an account that has exceeded the maximum \npermissible number of consecutive failed user account login attempts shall also be possible \nvia configuration, with the exception of administrative accounts, which shall get only \ntemporarily locked.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.5"
+      }
+    ],
+    "page_start": 24,
+    "page_end": 24
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-2-11",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-2",
+    "clause_id": "2.2.11",
+    "title": "Suspend accounts on non-use",
+    "body": "It shall be possible for the system to automatically suspend an account after \u2018X\u2019 days without \na valid login. Only the highest privilege account shall be exempted from this requirement. \nNote: X may be specified by operator. It can be implemented centrally also. \n \n\n\nITSAR No: ITSAR201012512                                                                                     Page 25 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "CIS Password Policy Guide"
+      }
+    ],
+    "page_start": 24,
+    "page_end": 25
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.1",
+    "title": "Secure Update",
+    "body": "a) Software package integrity shall be validated during the software update stage. \nb) IP Router shall support software package integrity validation via cryptographic means, e.g., \ndigital signature using Secure cryptographic controls prescribed in Table 1 of the latest \ndocument \u201cITSAR for Cryptographic Controls\u201d only. To this end, the IP Router shall have a list \nof public keys or certificates of authorized software sources, and uses the keys to verify that \nthe software update originated from only these sources. \nb) Tampered software shall not be executed or installed if integrity check fails. \nc) A security mechanism is required to guarantee that only authorized user can initiate and \ndeploy a software update and modify the list mentioned in (b) above. \n \nNote: Code signing (valid and not time expired) is also allowed as an option in (b) above.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.3.5"
+      }
+    ],
+    "page_start": 25,
+    "page_end": 25
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.2",
+    "title": "Secure Upgrade",
+    "body": "a) Software package integrity shall be validated during the software upgrade stage. \nb) IP Router shall support software package integrity validation via cryptographic means, \ne.g., digital signature using Secure cryptographic controls prescribed in Table 1 of the \nlatest document \u201cITSAR for Cryptographic Controls\u201d only. To this end, the IP Router \nshall have a list of public keys or certificates of authorized software sources, and uses \nthe keys to verify that the software upgrade originated from only these sources. \nc) Tampered software shall not be executed or installed if integrity check fails. \nd) A security mechanism is required to guarantee that only authorized users can initiate \nand deploy a software upgrade and modify the list mentioned in (b) above. \n \nNote: Code signing (valid and not time expired) is also allowed as an option in (b) above.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.3.5"
+      }
+    ],
+    "page_start": 25,
+    "page_end": 25
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.3",
+    "title": "Source code security assurance",
+    "body": "i) OEM shall follow best security practices including secure coding for software development. \nSource code shall be made available either at Telecom Security Testing Laboratory (TSTL) \npremises or at the mutually agreed location for source code review by the designated TSTL. \nIt shall be supported by furnishing the Software Test Document (STD).\n\nITSAR No: ITSAR201012512                                                                                     Page 26 of 83 \n \nii) Also, OEM shall submit the undertaking as below: \na. Industry standard best practices of secure coding have been followed during the entire \ndevelopment life cycle of the IP Router software which includes OEM developed code, \nthird party software and open-source code libraries used/embedded in the IP Router. \nb. IP Router software shall be free from Common Weakness Enumeration (CWE) top 25, \nOpen Worldwide Application Security Project (OWASP) top 10 security vulnerabilities \nand OWASP top 10 API Security vulnerabilities as on the date of latest release of \nproduct or three months prior to the date of offer of product for testing, whichever is \nlatest. For security weaknesses, vulnerabilities identified or discovered during the \ninterim period, OEM shall give mitigation plan. \nc. The binaries for IP Router and upgrades/updates thereafter generated from the source \ncode are free from all known security vulnerabilities stated in (ii) above.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "url",
+        "label": "Ref",
+        "locator": "https://cwe.mitre.org/top25/archive/2022/2022_cwe_top25.html"
+      },
+      {
+        "type": "url",
+        "label": "Ref",
+        "locator": "https://owasp.org/www-project-top-ten/"
+      },
+      {
+        "type": "url",
+        "label": "Ref",
+        "locator": "https://owasp.org/www-project-api-security/"
+      }
+    ],
+    "page_start": 25,
+    "page_end": 26
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.4",
+    "title": "Known Malware and backdoor Check",
+    "body": "OEM shall submit an undertaking stating that IP Router is free from all known malware and \nbackdoors as on the date of offer of IP Router to designated TSTL for testing and shall submit \ntheir internal Malware Test Document (MTD) of the IP Router to the designated TSTL.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 26,
+    "page_end": 26
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.5",
+    "title": "No unused software",
+    "body": "Software components or parts of software which are not needed for operation or functionality \nof the IP Router shall not be present/configured. Orphaned software components /packages \nshall not be present in IP Router. OEM shall provide the list of software that are necessary for \nIP Router\u2019s operation. In addition, OEM shall furnish an undertaking as \u201cIP Router does not \ncontain software that is not used in the functionality of IP Router.\u201d",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.3"
+      }
+    ],
+    "page_start": 26,
+    "page_end": 26
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.6",
+    "title": "Unnecessary Service Removal",
+    "body": "IP Router shall only run protocol handlers and services which are needed for its operation, \nand which do not have any known security vulnerabilities. In particular, by default the \nfollowing services shall be initially configured to be disabled on IP Router by the OEM except \nif services are needed during deployment. In that case those services shall be disabled \naccording to OEM\u2019s instructions after deployment is done. Disabled protocols may still need\n\nITSAR No: ITSAR201012512                                                                                     Page 27 of 83 \n \nto be enabled for other reasons by the operators, e.g., remote diagnostics. \n IP Router shall not support following services: \na. File Transfer Protocol (FTP) \nb. Trivial File Transfer Protocol (TFTP) \nc. Telnet \nd. rlogin, Rate Control Protocol (RCP), Remote Shell Protocol (RSH) \ne. HTTP \nf. Simple Network Management Protocol (SNMP) v1 and v2 \ng. SSHv1 \nh. Transmission Control Protocol (TCP) / User Datagram Protocol (UDP) Small Servers \n(Echo, Charges, Discard and Daytime) \ni. Finger \nj. Bootstrap Protocol (BOOTP) server \nk. Discovery protocols (Cisco Discovery Protocol (CDP), Link Layer Discovery Protocol \n(LLDP)) \nl. IP Identification Service (Idents) \nm. Packet Assembler/Disassembler (PAD) \nn. Maintenance Operations Protocol (MOP) \n \nAny other protocols, services that are vulnerable are also to be permanently disabled. \nFull documentation of required protocols and services (communication matrix) of the IP \nRouter and their purpose need to be provided by the OEM as a prerequisite for the test case.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.1"
+      }
+    ],
+    "page_start": 26,
+    "page_end": 27
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.7",
+    "title": "Restricting System Boot Source",
+    "body": "The IP Router shall boot only from the memory devices intended for this purpose. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.3.2]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 27,
+    "page_end": 27
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.8",
+    "title": "Secure Time Synchronization",
+    "body": "IP Router shall establish a secure communication channel through standard interface with the \nNetwork Time Protocol (NTP) / Precision Time Protocol (PTP) server as per appropriate TEC \nER (essential requirement) document. \n \nIP Router shall establish a secure communication channel strictly using Secure cryptographic \ncontrols prescribed in Table 1 of the latest document \u201cITSAR for Cryptographic Controls\u201d with \nNTP/PTP server. IP Router shall generate audit logs for all changes to time settings. \n \nIP Router shall support NTPv4 or later version to ensure secure time synchronization.\n\nITSAR No: ITSAR201012512                                                                                     Page 28 of 83 \n \n \nNote: RFC 8915 which proposes Network Time Security (NTS) as an extension field for the \nNTP version 4 is also permitted.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "RFC 5905"
+      }
+    ],
+    "page_start": 27,
+    "page_end": 28
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.9",
+    "title": "Restricted reachability of services",
+    "body": "IP Router shall restrict the reachability of services so that they can only be reached on \ninterfaces meant for the purpose. On interfaces where services are active, the reachability \nshall be limited to legitimate communication peers. This limitation shall be realized on the IP \nRouter itself (without external measures e.g., firewall, at network side) according to the \nrequirement detailed in section 2.7.1 Traffic Filtering. Administrative services (e.g., SSH, \nHyper Text Transfer Protocol Secure (HTTPS), Remote Desktop Protocol (RDP)) shall be \nrestricted to interfaces in the management plane to support separation of management traffic \nfrom user traffic.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.2"
+      }
+    ],
+    "page_start": 28,
+    "page_end": 28
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-3-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-3",
+    "clause_id": "2.3.10",
+    "title": "Self-Testing",
+    "body": "The IP Router\u2019s cryptographic module shall perform power-up self-tests and should perform \nconditional self- tests to ensure that the module is functioning properly. Power-up self-tests \nshall be performed when the cryptographic module is powered up during System \nbootup/restart.  \n \nConditional self-tests should be performed when an applicable security function or operation \nis invoked (i.e. security functions for which self-tests are required). If a cryptographic module \nfails a self-test, the module shall enter an error state and output an error indicator via the \nstatus output interface. The cryptographic module shall not perform any cryptographic \noperations while in an error state.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 28,
+    "page_end": 28
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-4-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-4",
+    "clause_id": "2.4.1",
+    "title": "No unused functions",
+    "body": "Unused functions i.e. the software and hardware functions which are not needed for operation \nor functionality of the IP Router shall be permanently deactivated. Permanently means that \nthey shall not be reactivated again after the IP Router\u2019s reboot. If unused functions of software \ncannot be deleted or uninstalled individually as required in clause \"2.3.5 No unused software\" \nof the present document, such functions shall be deactivated in the configuration of IP Router \npermanently.\n\nITSAR No: ITSAR201012512                                                                                     Page 29 of 83 \n \nThe list of hardware and software functions installed in the system shall match with the ones \nthat have been mentioned and deemed necessary for the operation of the IP Router. \nEXAMPLE: A debugging function in software which can be used for troubleshooting shall not \nbe activated during normal operation of the IP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.4"
+      }
+    ],
+    "page_start": 28,
+    "page_end": 29
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-4-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-4",
+    "clause_id": "2.4.2",
+    "title": "No unsupported components",
+    "body": "OEM to ensure that the IP Router shall not contain software and hardware components that \nare no longer supported by them or their 3rd Parties (e.g., vendor, producer or developer) \nincluding the open-source communities, such as components that have reached end-of-life or \nend-of-support. An undertaking in this regard shall be provided by OEM.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.3.2.5"
+      }
+    ],
+    "page_start": 29,
+    "page_end": 29
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-4-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-4",
+    "clause_id": "2.4.3",
+    "title": "Avoidance of Unspecified mode of Access",
+    "body": "IP Router shall not contain any access mechanism which is unspecified or not declared. An \nundertaking shall be given by the OEM as follows: \n \nThe IP router does not contain any wireless, optical, magnetic or any other component that \nmay be used as a covert channel.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 29,
+    "page_end": 29
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-5-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-5",
+    "clause_id": "2.5.1",
+    "title": "Audit trail storage and protection",
+    "body": "The security event log of IP Routers shall be access controlled (file access rights), so only \nprivilege users shall have access to read the log files but shall not be allowed to delete the log \nfiles. This requirement shall be applicable to Administrator also. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0. V.1.0.0 section 4.2.3.6.3]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 29,
+    "page_end": 29
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-5-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-5",
+    "clause_id": "2.5.2",
+    "title": "Audit Event Generation",
+    "body": "The IP Router shall log all security events with unique System References such as IP Address, \nMAC address, hostname, etc. It shall be possible to log the events as given in the Table below. \nThe IP Router shall record within each audit record at least information pertaining to Date \nand time of the event, type of event, subject identity, and the outcome (success or failure) of\n\nITSAR No: ITSAR201012512                                                                                     Page 30 of 83 \n \nthe event.  \nAdditional audit record information, depending on the audit event, shall also be provided as \ngiven in the Table below \n \nSr. \nNo. \nEvent Types (Mandatory \nor Optional) \nDescription \nEvent data to be logged \n1. \nIncorrect login attempts \n(Mandatory) \nRecords any user\u2019s \nincorrect login \nattempts to the IP \nrouter \nUsername \nSource (IP address) if remote \naccess \nOutcome of event (Success or \nfailure) \nTimestamp \n2. \nAdministrator access \n(Mandatory) \nRecords any access \nattempts to accounts \nthat have system \nprivileges. \nUsername \nTimestamp \nLength of session \nOutcome of event (Success or \nfailure) \nSource (IP address) if remote \naccess \n3. \nAccount administration \n(Mandatory) \n \nRecords all account \nadministration \nactivity, i.e. configure, \ndelete, copy, enable, \nand disable. \nAdministrator username \nAdministered account \nActivity performed \n(configure, delete, enable and \ndisable) \nOutcome of event (Success or \nfailure) \nTimestamp \n4. \nResource Usage \n(Mandatory) \nRecords events that \nhave been triggered \nValue exceeded \nValue reached\n\nITSAR No: ITSAR201012512                                                                                     Page 31 of 83 \n \nwhen system \nparameter values such \nas disk space, CPU load \nover a longer period \nhave exceeded their \ndefined thresholds. \n(Here suitable threshold \nvalues shall be defined \ndepending on the individual \nsystem.) \nOutcome of event (Success or \nfailure) \nTimestamp \n5. \nConfiguration change \n(Mandatory) \nChanges to \nconfiguration of the IP \nRouter \nChange made \nTimestamp \nOutcome of event (Success or \nfailure) \nUsername \n6. \nReboot/shutdown/ \ncrash \n(Mandatory) \nThis event records any \naction on the IP Router \nthat forces a reboot or \nshutdown OR where \nthe network device/ IP \nRouter has crashed. \nAction performed (boot, \nreboot, shutdown, etc.) \nUsername (for intentional \nactions) \nOutcome of event (Success or \nfailure) \nTimestamp \n7. \nInterface status change \n(Mandatory) \nChange to the status of \ninterfaces on the IP \nRouter (e.g., \nshutdown) \nInterface name and type \nStatus (shutdown, down, \nmissing link, etc.) \nOutcome of event (Success or \nfailure) \nTimestamp \n8. \nChange of group \nmembership or accounts \n(Mandatory) \n \nAny change of group \nmembership for \naccounts \n \nAdministrator username \nAdministered account \nActivity performed (group \nadded or removed)\n\nITSAR No: ITSAR201012512                                                                                     Page 32 of 83 \n \nOutcome of event (Success or \nfailure) \nTimestamp \n9. \nResetting Passwords \n(Mandatory) \nResetting of user \naccount passwords by \nthe Administrator \nAdministrator username \nAdministered account \nActivity performed \n(configure, delete, enable and \ndisable) \nOutcome of event (Success or \nfailure) \nTimestamp \n10. Services (Mandatory) \nStarting and Stopping \nof Services (if \napplicable) \nService Identity \nActivity performed (start, \nstop, etc.) \nTimestamp \nOutcome of event (Success or \nfailure) \n11. X.509 Certificate \nValidation (Optional) \nUnsuccessful attempt \nto validate a certificate \nTimestamp \nReason for failure \nSubject identity \nType of event \n12. Secure update \n(Mandatory) \nAttempt to initiate \nmanual update, \ninitiation of update, \ncompletion of update \nUser identity \nTimestamp \nOutcome of event (Success or \nfailure) \nActivity performed \n \nTime change (Mandatory) \nOld value of time\n\nITSAR No: ITSAR201012512                                                                                     Page 33 of 83 \n \n13. \nChange in time \nsettings \nNew value of time \nTimestamp \nOrigin of attempt to change \ntime (e.g., IP address) \nSubject identity \nOutcome of event (Success or \nfailure) \nUser identity \n14. Session unlocking \n/termination (Optional) \nAny attempts at \nunlocking of an \ninteractive session, \ntermination of a \nremote session by the \nsession locking \nmechanism, \ntermination of an \ninteractive session \nUser identity (wherever \napplicable) \nTimestamp \nOutcome of event (Success or \nfailure) \nSubject identity \nActivity performed \nType of event \n15. Trusted Communication \npaths with IT entities such \nas Authentication Server, \nAudit Server, NTP Server, \netc. and for authorized \nremote administrators \n(Optional) \nInitiation, Termination \nand Failure of trusted \nCommunication paths \nTimestamp \nInitiator identity (as \napplicable) \nTarget identity (as \napplicable) \nUser identity (in case of \nRemote administrator access) \nType of event \nOutcome of event (Success or \nfailure, as applicable) \n16. Audit data changes \nTimestamp\n\nITSAR No: ITSAR201012512                                                                                     Page 34 of 83 \n \n(Mandatory) \nChanges to audit data \nincluding deletion of \naudit data \nType of event (audit data \ndeletion, audit data \nmodification) \nOutcome of event (Success or \nfailure) \nSubject identity \nUser identity \nOrigin of attempt to change \ntime (e.g., IP address) \nDetails of data deleted or \nmodified \n17. User Login (Mandatory) \nAll use of Identification \nand authentication \nmechanisms. \nUser identity \nOrigin of attempt (IP address) \nOutcome of event (Success or \nfailure) \nTimestamp \n18 \nAccess Control Policy \nviolations (mandatory) \nAny failure of a packet \nto match an ACL rule \nallowing traversal of \nthe router \nDate /Time stamps, \nThe source, destination \nand protocol attributes \nof the Traffic \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.3.6.1]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 29,
+    "page_end": 34
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-5-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-5",
+    "clause_id": "2.5.3",
+    "title": "Secure Log Export",
+    "body": "a. IP Router shall support forwarding of security event logging data to an external system \navailable by push or pull mechanism through diverse links. \nb. Log functions shall support secure uploading of log files to a central location or to a \nsystem external for the IP Router. \nc. IP Router shall be able to store the generated audit/log data locally. The memory for this \npurpose shall be dimensioned to cater for the continuous storage of two days of \naudit/log data. OEM shall submit justification document for sufficiency of local storage \nrequirement. \nd. Secure Log export shall comply with the secure cryptographic controls prescribed in\n\nITSAR No: ITSAR201012512                                                                                     Page 35 of 83 \n \nTable 1 of the latest document \u201cITSAR for Cryptographic Controls\u201d only. \n \n[Reference: TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.6.2]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 34,
+    "page_end": 35
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.1",
+    "title": "Cryptographic Based Secure Communication",
+    "body": "IP Router shall communicate with the connected entities strictly using the secure \ncryptographic controls prescribed in Table 1 of the latest document \u201cITSAR for Cryptographic \nControls\u201d only.  \n \nOEM shall submit to TSTL, the list of the connected entities with IP Router and the method of \nsecure communication with each entity with details of interface, protocol stack implemented, \nconfiguration, detailed procedure of establishing communication with each entity and any \nother details required for verifying this requirement.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 35,
+    "page_end": 35
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.2",
+    "title": "Cryptographic Module Security Assurance",
+    "body": "Cryptographic module embedded inside the IP Router (in the form of hardware, software or \nfirmware) that provides all the necessary security services such as authentication, integrity \nand confidentiality is designed and implemented in compliance with FIPS 140-2 or later as \nprescribed by NIST standards. \n \nTill further instructions, this clause will be considered \u2018complied\u2019 by submission of an \nundertaking by the OEM in specified format along with self-certified test reports. An \nundertaking is to be submitted by the OEM mentioning that \u201cCryptographic module embedded \ninside the IP Router (in the form of hardware, software or firmware) that provides all the \nnecessary security services such as authentication, integrity and confidentiality is designed \nand implemented in compliance with FIPS 140-2 or later as prescribed by NIST standards.\u201d \n \n[Ref: 1.  ENISA Recommendation \u201cStandardization in support of the cybersecurity \ncertification\u201d, Dec 2019 \n 2. https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.140-2.pdf]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 35,
+    "page_end": 35
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.3",
+    "title": "Cryptographic Algorithms implementation Security Assurance",
+    "body": "Cryptographic algorithm implemented inside the Crypto module of IP Router shall be in \ncompliance with the respective latest FIPS standards (for the specific crypto algorithm). Till \nfurther instructions, this clause will be considered \u2018complied\u2019 by submission of an undertaking\n\nITSAR No: ITSAR201012512                                                                                     Page 36 of 83 \n \nby the OEM in specified format along with self-certified test reports.  \n \nAn undertaking is to be submitted by the OEM mentioning that \u201cCryptographic algorithms \nimplemented inside the Crypto module of IP Router is in compliance with the respective latest \nFIPS standards (for the specific crypto algorithm embedded inside the IP Router).\u201d",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 35,
+    "page_end": 36
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.4",
+    "title": "Protecting data and information \u2013 Confidential System Internal Data",
+    "body": "a) When the IP Router is in normal operational mode (i.e. not in maintenance mode) there \nshall be no system function that reveals confidential system internal data in the clear text to \nusers and administrators.  \nSuch functions could be, for example, local or remote OAM CLI or GUI, logging messages, \nalarms, configuration file exports etc. Confidential system internal data contains \nauthentication data (i.e., PINs, cryptographic keys, passwords, cookies) as well as system \ninternal data that is not required for systems administration. \nb) Access to maintenance mode shall be restricted only to authorized privileged users.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.33.117-17.1.0 V1.1.0. Section 4.2.3.2.2."
+      }
+    ],
+    "page_start": 36,
+    "page_end": 36
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.5",
+    "title": "Protecting data and information in storage",
+    "body": "a. For sensitive data (persistent or temporary) in storage, read access rights shall be \nrestricted. Sensitive files of IP Router that are needed for the functionality shall be \nprotected against manipulation strictly using the Secure cryptographic controls prescribed \nin Table 1 of the latest document \u201cITSAR for Cryptographic Controls\u201d with appropriate non-\nrepudiation controls. \nb. In addition, the following rules apply for: \ni) Systems that need access to identification and authentication data in the \nclear/readable form e.g., in order to perform an activity/operation. Such systems shall \nnot store this data in the clear/readable form, but scramble or encrypt it by \nimplementation-specific means. \nii) Systems that do not need access to sensitive data (e.g., user passwords) in the clear. \nSuch systems shall hash this sensitive data strictly using the cryptographic controls \nprescribed in Table 1 of the latest document \u201cITSAR for Cryptographic Controls\u201d only. \niii) Stored files in the IP Router shall be protected against manipulation strictly using \nSecure cryptographic controls prescribed in Table 1 of the latest document \u201cITSAR for \nCryptographic Controls\u201d only. \n\n\nITSAR No: ITSAR201012512                                                                                     Page 37 of 83 \n \n2.6.6 Protection against Copy of Data \n \nIP Router shall have protection against creating a copy of data in use / data in transit.  \nProtective measure shall exist against use of available system functions / software residing in \nNetwork product to create copy of data for illegal transmission.  The software functions and \ncomponents in the IP Router for creation of data copy are to be disabled or sufficiently secured \nto prevent illegal copy of data.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.2.3"
+      }
+    ],
+    "page_start": 36,
+    "page_end": 37
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.7",
+    "title": "Protection against Data Exfiltration - Overt Channel",
+    "body": "a) IP Router shall have mechanisms to prevent data exfiltration attacks for theft of data in \nuse and data in transit. \nb) Establishment of outbound overt channels such as, HTTPS, Instant Messaging (IM), Peer \nto Peer (P2P), Email etc. shall be forbidden if they are auto-initiated by / auto originated \nfrom the IP Router. \nc) Session logs shall be generated for establishment of any session initiated by either user or \nIP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 37,
+    "page_end": 37
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-6-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-6",
+    "clause_id": "2.6.8",
+    "title": "Protection against Data Exfiltration - Covert Channel",
+    "body": "a) IP Router shall have mechanisms to prevent data exfiltration attacks for theft of data in \nuse and data in transit (within its boundary). \nb) Establishment of outbound covert channels and tunnels such as Domain Name System \n(DNS) Tunnel, HTTPS Tunnel, Internet Control Message Protocol (ICMP) Tunnel, \nTransport Layer Security (TLS), Secure Sockets Layer (SSL), SSH, Internet Protocol \nSecurity (IPSec), Virtual Private Network (VPN), Real-time Transfer Protocol (RTP) \nEncapsulation etc. shall be forbidden if they are auto-initiated by / auto-originated from \nthe IP Router. \nc) Session logs shall be generated for establishment of any session initiated by either user \nor IP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 37,
+    "page_end": 37
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-7-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-7",
+    "clause_id": "2.7.1",
+    "title": "Traffic Filtering \u2013 Network Level",
+    "body": "The IP Router shall provide a mechanism to filter incoming IP packets on any IP interface. \n(Refer to RFC 3871). In particular, the IP Router shall provide a mechanism: \na) To filter incoming IP packets on any IP interface at Network Layer and Transport Layer \nof the stack ISO/OSI. \nb) To allow specified actions to be taken when a filter rule matches. In particular at least               \nthe following actions shall be supported:\n\nITSAR No: ITSAR201012512                                                                                     Page 38 of 83 \n \ni. \nDiscard/Drop: the matching message is discarded; no subsequent rules are \napplied and no answer is sent back. \nii. \nAccept: the matching message is accepted. \niii. \nAccount: the matching message is accounted for i.e. a counter for the rule is                  \nincremented. This action shall be combined with the previous ones. This feature \nis useful to monitor traffic before its blocking. \nc) To enable/disable for each rule the logging for Dropped packets, i.e. details on \nmessages matching the rule for troubleshooting. \nd) To filter based on the value(s) of any portion of the protocol header. \ne) To reset the accounting. \nf) IP router shall provide a mechanism to disable/enable each defined rule. \n \n[Ref:  1. TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.6.2.1 \n            2. RFC 3871 - Operational Security Requirements for Large Internet Service Provider \n(ISP) IP Network Infrastructure]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 37,
+    "page_end": 38
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-7-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-7",
+    "clause_id": "2.7.2",
+    "title": "Traffic Separation",
+    "body": "The IP Router shall support the physical or logical separation of traffic belonging to different \nnetwork domains. For example, OAM traffic and control plane traffic belong to different \nnetwork domains. Refer to RFC 3871 for further information. \n \n \n          2.  RFC 3871 - Operational Security Requirements for Large Internet Service Provider \n(ISP) IP Network Infrastructure]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "1. TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 section 4.3.5.1"
+      }
+    ],
+    "page_start": 38,
+    "page_end": 38
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-7-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-7",
+    "clause_id": "2.7.3",
+    "title": "Traffic Protection \u2013Anti-Spoofing",
+    "body": "Systems shall not process IP packets if their source address is not reachable via the incoming \ninterface. Implementation example: Use of \"Reverse Path Filter\" (RPF) provides this function. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.3.1.1]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 38,
+    "page_end": 38
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-8-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-8",
+    "clause_id": "2.8.1",
+    "title": "Network Level and application-level DDoS",
+    "body": "IP Router shall have protection mechanisms against Network-level and Application-level \nDistributed Denial of Service (DDoS) attacks \n \nIP Router shall provide security measures to deal with overload situations which may occur\n\nITSAR No: ITSAR201012512                                                                                     Page 39 of 83 \n \nas a result of a denial-of-service attack or during periods of increased traffic. In particular, \npartial or complete impairment of system availability shall be avoided. Potential protective \nmeasures may include: \na) Restricting available RAM per application \nb) Restricting maximum sessions for a Web/Database application \nc) Defining the maximum size of a dataset \nd) Restricting Central Processing Unit (CPU) resources per process \ne) Prioritizing processes \nf) Limiting amount or size of transactions of a user or from an IP address in a specific time \nrange. \ng) Limiting amount or size of transactions to an IP address/Port Address in a specific time \nrange",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.3.1"
+      }
+    ],
+    "page_start": 38,
+    "page_end": 39
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-8-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-8",
+    "clause_id": "2.8.2",
+    "title": "Excessive Overload Protection",
+    "body": "IP Router shall act in a predictable way if an overload situation cannot be prevented. IP Router \nshall be built in this way that it can react on an overload situation in a controlled way. \nHowever, it is possible that a situation happens where the security measures are no longer \nsufficient. In such case it shall be ensured that the IP Router cannot reach an undefined and \nthus potentially insecure state. In an extreme case this means that a controlled system \nshutdown is preferable to uncontrolled failure of the security functions and thus loss of system \nprotection. \nThe OEM shall provide a technical description of the IP Router Over Load Control mechanisms \n(especially whether these mechanisms rely on cooperation of other network elements). \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.3.3.3]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 39,
+    "page_end": 39
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-8-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-8",
+    "clause_id": "2.8.3",
+    "title": "Filtering IP Options",
+    "body": "IP packets with unnecessary options or extension headers shall not be processed by IP Router. \nIP options and extension headers (e.g. source routing) are only required in exceptional cases. \nSo, all packets with enabled IP options or extension headers shall be filtered by the IP Router. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.4.1.1.3]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 39,
+    "page_end": 39
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-8-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-8",
+    "clause_id": "2.8.4",
+    "title": "Interface Robustness Requirements",
+    "body": "IP Router shall not be affected in its availability or robustness by incoming packets, from \nother network elements, that are manipulated or differing the norm. This means that\n\nITSAR No: ITSAR201012512                                                                                     Page 40 of 83 \n \nappropriate packets shall be detected as invalid and be discarded. The process shall not be \naffecting the performance of IP Router. This robustness shall be just as effective for a great \nmass of invalid packets as for individual or a small number of packets. \n \nExamples of such packets are: \na. Mass-produced TCP packets with a set Synchronize (SYN) flag to produce half-open \nTCP connections (SYN flooding attack).  \nb. Packets with the same IP sender address and IP recipient address (Land attack). \nc. Mass-produced ICMP packets with the broadcast address of a network as target \naddress (Smurf attack). \nd. Fragmented IP packets with overlapping offset fields (Teardrop attack). \ne. ICMP packets that are larger than the maximum permitted size (65,535 Bytes) of IP \nversion 4 (IPv4) packets (Ping-of-death attack).  \nf. Uncorrelated reply packets (i.e. packets which cannot be correlated to any request).",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 section 4.2.6.2.2"
+      }
+    ],
+    "page_start": 39,
+    "page_end": 40
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-9-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-9",
+    "clause_id": "2.9.1",
+    "title": "Fuzzing \u2013 Network and Application Level",
+    "body": "It shall be ensured that externally reachable services of IP Router are reasonably robust when \nreceiving unexpected input \n \nNote: Vendor is expected to provide the list of protocols supported by the IP Router  \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.4.4]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 40,
+    "page_end": 40
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-9-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-9",
+    "clause_id": "2.9.2",
+    "title": "Port Scanning",
+    "body": "It shall be ensured that on all network interfaces of IP Router, only documented ports on the \ntransport layer respond to requests from outside the system. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.4.2]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 40,
+    "page_end": 40
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-9-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-9",
+    "clause_id": "2.9.3",
+    "title": "Vulnerability Scanning",
+    "body": "The purpose of vulnerability scanning is to ensure that there no known vulnerabilities (or that \nrelevant vulnerabilities are identified and remediation plans in place to mitigate them) on IP \nRouter, both in the OS and in the applications installed, that can be detected by means of \nautomatic testing tools via the Internet Protocol enabled network interfaces.\n\nITSAR No: ITSAR201012512                                                                                     Page 41 of 83 \n \n \nThe vulnerabilities found during the Vulnerability Scanning/Assessment process shall be \nremediated as below. For other than critical vulnerabilities, OEM shall provide a \nremediation plan. \n \nSr. No. \nCVSS Score \nSeverity \nRemediation \n1 \n9.0 - 10.0 \nCritical \nTo be patched immediately \n2 \n7.0 - 8.9 \nHigh \nTo be patched within a month \n3 \n4.0 - 6.9 \nMedium \nTo be patched within three months \n4 \n0.1 - 3.9 \nLow \nTo be patched within an year \nZero-day vulnerabilities shall be remediated immediately or as soon as possible. \n \n[Ref: 1. TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 section 4.4.3 \n 2. https://nvd.nist.gov/vuln-metrics/cvss  \n 3. GSMA NG 133 Cloud Infrastructure Reference Architecture]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 40,
+    "page_end": 41
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.1",
+    "title": "Growing Content Handling",
+    "body": "a) Growing or dynamic content shall not influence system functions of IP Router. \nb) A file system that reaches its maximum capacity shall lead to an event getting logged with \nappropriate message parameters and shall not stop IP Router from operating properly. \nTherefore, countermeasures shall be taken to ensure that this scenario is avoided. The \ncountermeasures are usage of dedicated file systems, separated from main system functions, \nor quotas, or at least a file system monitoring.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.4.1.1.1"
+      }
+    ],
+    "page_start": 41,
+    "page_end": 41
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.2",
+    "title": "Handling of ICMP",
+    "body": "Processing of ICMPv4 and ICMPv6 packets which are not required for operation shall be \ndisabled on the IP Router. In particular, there are certain types of ICMP4 and ICMPv6 that are \nnot used in most networks, but represent a risk. \n \nICMP message types which on receipt lead to responses or to configuration changes are not \nmentioned in this requirement, but they may be necessary to support relevant and specified \nnetworking features. Those must be documented.\n\nITSAR No: ITSAR201012512                                                                                     Page 42 of 83 \n \n \nCertain ICMP types are generally permitted and do not need to be specifically documented. \n \nThe IP Router shall not send certain ICMP types by default, but it may support the option to \nenable utilization of these types (e.g. for debugging). This is marked as \"Optional\" in below \ntable. \nType (IPv4) Type (IPv6) Description \nSend \nRespond to \n0 \n128 \nEcho Reply \nOptional (i.e. as \nautomatic reply to \n\"Echo Request\") \nN/A \n3 \n1 \nDestination Unreachable Permitted \nN/A \n8 \n129 \nEcho Request \nPermitted \nOptional \n11 \n3 \nTime Exceeded \nOptional \nN/A \n12 \n4 \nParameter Problem \nPermitted \nN/A \nN/A \n2 \nPacket Too Big \nPermitted \nN/A \nN/A \n135 \nNeighbour Solicitation \nPermitted \nPermitted \nN/A \n136 \nNeighbour Advertisement Permitted \nN/A \nThe IP Router shall not respond to, or process (i.e. do changes to configuration), under any \ncircumstances, certain ICMP message types as marked in below table. \nType \n(IPv4) \nType \n(IPv6) \nDescription \nSend \nRespond to \nProcess (i.e., do \nchanges to \nconfiguration) \n5 \n137 \nRedirect \nN/A \nN/A \nNot Permitted \n13 \nN/A \nTimestamp \nN/A \nNot \nPermitted \nN/A \n14 \nN/A \nTimestamp \nReply \nNot Permitted \n(i.e., as automatic \nreply to \n\"Timestamp\") \nN/A \nN/A \nN/A \n133 \nRouter \nSolicitation \nN/A \nPermitted  \nPermitted  \nN/A \n134 \nRouter \nAdvertisement \nN/A \nN/A  \nPermitted  \n \n\n\nITSAR No: ITSAR201012512                                                                                     Page 43 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. Section 4.2.4.1.1.2"
+      }
+    ],
+    "page_start": 41,
+    "page_end": 43
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.3",
+    "title": "Authenticated Privilege Escalation only",
+    "body": "IP Router shall not support privilege escalation method in interactive sessions (both CLI and \nGUI) which allows a user to gain administrator/root privileges from another user account \nwithout re-authentication.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.4.1.2.1"
+      }
+    ],
+    "page_start": 43,
+    "page_end": 43
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.4",
+    "title": "System account identification",
+    "body": "Each system user account in IP Router shall have a unique User ID (UID) with appropriate \nnon-repudiation controls.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.4.2.2"
+      }
+    ],
+    "page_start": 43,
+    "page_end": 43
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.5",
+    "title": "OS Hardening - Minimized kernel network functions",
+    "body": "OEM shall submit the process for OS Hardening undertaken to justify that the OS is sufficiently \nhardened and Kernel based applications / functions not needed for the operation of the \nNetwork product are deactivated.  \nOEM to provide information on steps taken in this regard. In particular, the following ones \nshall be disabled by default: \n \na) Proxy Address Resolution Protocol (ARP) (to prevent resource exhaustion \nattack and man-in-the-middle attacks) \nb) Directed broadcast (to prevent attacks like Smurf, Denial of Service etc.) \nc) IPv4 Multicast handling. In particular, all packets with IP source or destination \naddress \nbelonging \nto \nthe \nmulticast \nIP \nranges \n(224.0.0.0 \nthrough \n239.255.255.255) shall be discarded by default and multicast route caching and \nforwarding shall be disabled to prevent Smurf and Fraggle attacks. A \nconfiguration option shall be available to enable the IPv4 multicast handling if \nrequired. \nd) Gratuitous ARP messages (to prevent ARP Cache Poisoning attacks)",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.3.1.2"
+      }
+    ],
+    "page_start": 43,
+    "page_end": 43
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.6",
+    "title": "No automatic launch of removable media",
+    "body": "ITSAR No: ITSAR201012512                                                                                     Page 44 of 83 \n \n \nIP Router shall not automatically launch any application when a removable media device such \nas Compact Disk (CD), Digital Versatile Disk (DVD), Universal Serial Bus (USB)-Sticks or USB-\nStorage drive is connected. If the operating system supports an automatic launch, it shall be \ndeactivated unless it is required to support availability requirements.  \n \n[Ref [3]: TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.3.1.3]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 43,
+    "page_end": 44
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.7",
+    "title": "Protection from buffer overflows",
+    "body": "IP Router shall support mechanisms for buffer overflow protection. Documentation which \ndescribes these buffer overflow mechanisms and also how to check that they have been \nenabled and/or implemented shall be provided by OEM.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.3.1.5"
+      }
+    ],
+    "page_start": 44,
+    "page_end": 44
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.8",
+    "title": "External file system mount restrictions",
+    "body": "If normal users are allowed to mount external file systems (attached locally or via the \nnetwork), OS-level restrictions shall be set properly in IP Router in order to prevent privilege \nescalation or extended access permissions due to the contents of the mounted file systems. \nOS-level restrictions shall apply to normal users against mount / use of removable media \ndevices (e.g., USB drive, CD ROM etc.) for data transfer.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.3.1.6"
+      }
+    ],
+    "page_start": 44,
+    "page_end": 44
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.9",
+    "title": "File-system Authorization privileges",
+    "body": "IP Router shall be designed to ensure that only users that are authorized to modify files, data, \ndirectories, or file systems have the necessary privileges to do so.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.2.7"
+      }
+    ],
+    "page_start": 44,
+    "page_end": 44
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-10-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-10",
+    "clause_id": "2.10.10",
+    "title": "SYN Flood Prevention",
+    "body": "IP Router shall support a mechanism to prevent Syn Flood attacks. This feature shall be \nenabled by default. \n \n\n\nITSAR No: ITSAR201012512                                                                                     Page 45 of 83 \n \n2.10.11Restrictions on running Scripts / Batch-processes \n \nRequirement: \n \nScheduled tasks for carrying out the activities such as taking the backups, monitoring disk \nspace and system maintenance activities shall be executed by the privileged user such as \nadministrator only. Similarly, IP Router shall have feature to restrict Scripts / Batch processes \n/ Macros usage among various users. It shall be possible to administratively configure \nscheduled tasks usage i.e. cron-Job usage (permit / deny) among various users like Normal \nusers, privileged users. \n2.10.12Restrictions on Soft-Restart \n \nRequirement: \n \nIP Router shall restrict software-based system restart options usage among various users. The \nsoftware reset / restart either through command or use of key-combinations like \nCTRL+ALT+DEL is not available to normal users for prevention of unintended / malicious \ntrigger of system reset / restart.  \n\nThis entire section of the security requirements is applicable if the IP Router supports web \nmanagement interface.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section - 4.3.3.1.4"
+      }
+    ],
+    "page_start": 44,
+    "page_end": 45
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.1",
+    "title": "HTTPS",
+    "body": "The communication between Web client and Web server shall be protected strictly using the   \nSecure cryptographic controls prescribed in Table1 of the latest document \u201cCryptographic \nControls for Indian Telecom Security Assurance Requirement ITSAR\u201d only",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.5.1"
+      }
+    ],
+    "page_start": 45,
+    "page_end": 45
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.2",
+    "title": "Webserver logging",
+    "body": "Access to the webserver (both successful as well as failed attempts) shall be logged by IP \nRouter. The web server log shall contain the following information: \n1) Access timestamp \n2) Source (IP address) \n3) Account (if known) \n4) Attempted login name (if the associated account does not exist) \n5) Relevant fields in http request. The URL should be included whenever possible.\n\nITSAR No: ITSAR201012512                                                                                     Page 46 of 83 \n \n6) Status code of web server response",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.5.2.1"
+      }
+    ],
+    "page_start": 45,
+    "page_end": 46
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.3",
+    "title": "HTTP input validation",
+    "body": "The IP Router Web Server shall have a mechanism in place to ensure that web application \ninputs are not vulnerable to command injection or cross-site scripting attacks. The IP Router \nWeb Server shall validate, filter, escape, and encode user-controllable input before it is placed \nin output that is used as a web page that is served to other users.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.5.4"
+      }
+    ],
+    "page_start": 46,
+    "page_end": 46
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.4",
+    "title": "No system privileges",
+    "body": "No web server processes shall run with system privileges. This is best achieved if the web \nserver runs under an account that has minimum privileges. If a process is started by a user \nwith system privileges, execution shall be transferred to a different user without system \nprivileges after the start.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.2"
+      }
+    ],
+    "page_start": 46,
+    "page_end": 46
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.5",
+    "title": "No unused HTTP methods",
+    "body": "HTTP methods that are not required for IP Router operation shall be deactivated. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0 section 4.3.4.3]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 46,
+    "page_end": 46
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.6",
+    "title": "No unused add-ons",
+    "body": "All optional add-ons and components of the web server shall be deactivated if they are not \nrequired for IP Router operation. In particular, Common Gateway Interface (CGI) or other \nscripting components, Server Side Includes (SSI), and Web based Distributed Authoring and \nVersioning (WebDAV) shall be deactivated if they are not required.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.4"
+      }
+    ],
+    "page_start": 46,
+    "page_end": 46
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.7",
+    "title": "No compiler, interpreter, or shell via CGI or other server- side scripting",
+    "body": "ITSAR No: ITSAR201012512                                                                                     Page 47 of 83 \n \n \nIf CGI (Common Gateway Interface) or other scripting technology is used, the CGI directory - \nor other corresponding scripting directory - shall not include compilers or interpreters.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.5"
+      }
+    ],
+    "page_start": 46,
+    "page_end": 47
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.8",
+    "title": "No CGI or other scripting for uploads",
+    "body": "If CGI or other scripting technology is used, the associated CGI/script directory shall not be \nused for uploads.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.6"
+      }
+    ],
+    "page_start": 47,
+    "page_end": 47
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.9",
+    "title": "No execution of system commands with SSI",
+    "body": "If Server Side Includes (SSI) is active, the execution of system commands shall be deactivated.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.7"
+      }
+    ],
+    "page_start": 47,
+    "page_end": 47
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.10",
+    "title": "Access rights for web server configuration",
+    "body": "Access rights for IP Router web server configuration files shall only be granted to the owner \nof the web server process or to a user with system privileges. Implementation example: Delete \n\"read\" and \"write\" access rights for \"others.\" Only grant \"write\" access to the user who \nconfigures the web server. \n \n[Reference: TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0 section 4.3.4.8]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 47,
+    "page_end": 47
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-11",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.11",
+    "title": "No default content",
+    "body": "Default content (examples, help files, documentation, aliases) that is provided with the \nstandard installation of the IP Router web server shall be removed.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.9"
+      }
+    ],
+    "page_start": 47,
+    "page_end": 47
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-12",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.12",
+    "title": "No directory listings",
+    "body": "Directory listings (indexing) / \"Directory browsing\" shall be deactivated.\n\nITSAR No: ITSAR201012512                                                                                     Page 48 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.10"
+      }
+    ],
+    "page_start": 47,
+    "page_end": 48
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-13",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.13",
+    "title": "Web server information in HTTP headers",
+    "body": "The HTTP header shall not include information on the version of the IP Router web server and \nthe modules/add-ons used.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.11"
+      }
+    ],
+    "page_start": 48,
+    "page_end": 48
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-14",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.14",
+    "title": "Web server information in error pages",
+    "body": "User-defined error pages shall not include version information about the IP Router web server \nand the modules/add-ons used. Error messages shall not include internal information such as \ninternal  \nserver names, error codes, etc. Default error pages of the IP Router web server shall be \nreplaced by error pages defined by the OEM",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.12"
+      }
+    ],
+    "page_start": 48,
+    "page_end": 48
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-15",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.15",
+    "title": "Minimized file type mappings",
+    "body": "File type- or script-mappings that are not required for IP Router operation shall be deleted, \ne.g. php, phtml, js, sh, csh, bin, exe, pl, vbe, vbs.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.13"
+      }
+    ],
+    "page_start": 48,
+    "page_end": 48
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-16",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.16",
+    "title": "Restricted file access",
+    "body": "Restrictive access rights shall be assigned to all files which are directly or indirectly (e.g. via \nlinks or in virtual directories) in the IP Router web server's document directory. In particular, \nthe IP Router web server shall not be able to access files which are not meant to be delivered.  \n \n \n2.11.17HTTP User sessions \n \nRequirement: \n \nTo protect user sessions the IP Router web server shall support the following session ID and \nsession cookie requirements:\n\nITSAR No: ITSAR201012512                                                                                     Page 49 of 83 \n \ni. \nThe session ID shall uniquely identify the user and distinguish the session from all \nother active sessions. \nii. \nThe session ID shall be unpredictable. \niii. \nThe session ID shall not contain sensitive information in clear text (e.g. account \nnumber, social security, etc.). \niv. \nIn addition to the Session Idle Timeout the IP Router Web server shall terminate \nautomatically sessions after a configurable maximum lifetime. This maximum lifetime \ndefines the maximum session span. When the maximum lifetime expires, the session \nshall be closed, the session ID shall be deleted and the user shall be forced to \n(re)authenticate in the web application and to establish a new session. The default \nvalue for this maximum lifetime shall be set to 8 hours. \nv. \nSession IDs shall be regenerated for each new session (e.g. each time a user log in) \nvi. \nThe session ID shall not be reused or renewed in subsequent sessions \nvii. \nThe IP Router shall not use persistent cookies to manage sessions but only session \ncookies. This means that neither the \"expire\" nor the \"max-age\" attribute shall be set \nin the cookies. \nviii. \nWhere session cookies are used the attribute 'Http Only' shall be set to true \nix. \nWhere session cookies are used the 'domain' attribute shall be set to ensure that the    \ncookie can only be sent to the specified domain. \nx. \nWhere session cookies are used the 'path' attribute shall be set to ensure that cookie \ncan only be sent to the specified directory or sub-directory. \nxi. \nThe IP Router shall not accept session identifiers from GET/POST variables.  \nxii. \nThe IP Router shall be configured to only accept server generate session IDs.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0 section 4.3.4.14"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.2.5.3"
+      }
+    ],
+    "page_start": 48,
+    "page_end": 49
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-11-18",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-11",
+    "clause_id": "2.11.18",
+    "title": "Execute rights exclusive for CGI/Scripting directory",
+    "body": "If CGI or other scripting technology is used, only the CGI/Scripting directory shall be \nconfigured with execute rights. Other directories used or meant for web content shall not have \nexecute rights.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TSDSI STD T1.3GPP 33.117-17.2.0 V.1.0.0. section 4.3.4.15"
+      }
+    ],
+    "page_start": 49,
+    "page_end": 49
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.1",
+    "title": "Remote Diagnostic Procedure \u2013 Verification",
+    "body": "If the IP Router is providing Remote access for troubleshooting purposes/alarm \nmaintenance then it shall be allowed only for authorized users, other than the root user. \nAll activities performed by the remote user are to be logged by the IP Router with the following \nparameters: \na. User id\n\nITSAR No: ITSAR201012512                                                                                     Page 50 of 83 \n \nb. Time stamp \nc. Interface type \nd. Event type (e.g., CRITICAL, MAJOR, MINOR) \ne. Command/activity performed \nf. Result type (e.g., SUCCESS, FAILURE). \ng. IP Address of remote machine",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "GSMA NG 133: GSM Association Non-confidential Official Document NG.133 \u2013"
+      }
+    ],
+    "page_start": 49,
+    "page_end": 50
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.2",
+    "title": "No System Password Recovery",
+    "body": "In the event of system password reset, the entire configuration of the IP Router shall be \nirretrievably deleted. \nNo provision shall exist for password recovery.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 50,
+    "page_end": 50
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.3",
+    "title": "Secure System Software Revocation",
+    "body": "Once the IP Router software image is legally updated/upgraded with New Software Image, \nit shall normally not be possible to roll back to a previous software image. In case roll back is \nessential, it shall be done only by the administrator with appropriate non-repudiation \ncontrols. \nIP Router shall support a well-established control mechanism for rolling back to previous \nsoftware image.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 50,
+    "page_end": 50
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.4",
+    "title": "Software Integrity Check \u2013 Installation",
+    "body": "IP Router shall validate the software package integrity before the installation stage strictly \nusing the Secure cryptographic controls prescribed in Table 1 of the latest document \u201cITSAR \nfor Cryptographic Controls\u201d only. \nTampered software shall not be executed or installed if integrity check fails.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.3.5"
+      }
+    ],
+    "page_start": 50,
+    "page_end": 50
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.5",
+    "title": "Software Integrity Check \u2013 Boot",
+    "body": "The IP Router shall verify the integrity of a software component by comparing the result of a \nmeasurement of the component, typically a standard cryptographic hash generated strictly\n\nITSAR No: ITSAR201012512                                                                                     Page 51 of 83 \n \nusing the Secure cryptographic controls prescribed in Table 1 of the latest document \u201cITSAR \nfor Cryptographic Controls\u201d to the expected reference value.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 50,
+    "page_end": 51
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.6",
+    "title": "Unused Physical and Logical Interfaces Disabling",
+    "body": "IP Router shall support the mechanism to verify both the physical and logical interfaces exist \nin the product. Physical and logical accessible interfaces (except console interface) which are \nnot under use shall be disabled so that they remain inactive even in the event of reboot. \nNote: List of the default used Physical/Logical Interfaces/Ports as given by the OEM shall \nmatch the list of Physical/Logical Interfaces/Ports that are necessary for the operation of the \nIP Router.",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 51,
+    "page_end": 51
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.7",
+    "title": "Predefined accounts shall be deleted or disabled",
+    "body": "Predefined or default user accounts (other than Admin/Root) in IP Router shall be deleted or \ndisabled. \n[Ref TEC 64498:2024/TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 Section 4.2.3.4.2.2]",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 51,
+    "page_end": 51
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-2-12-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-2-12",
+    "clause_id": "2.12.8",
+    "title": "Security Algorithm Modification",
+    "body": "When IP Router is establishing session/ communication channel with any other Network \nelement, or while communication in the progress, IP Router shall have protection against a \ndowngrade attack/bidding down attack for the use of a weaker algorithm.\n\nITSAR No: ITSAR201012512                                                                                     Page 52 of 83",
+    "requirement_type": "common",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 51,
+    "page_end": 52
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.1",
+    "title": "Control Plane Traffic",
+    "body": "IP Router functionalities such as building routing tables, forwarding tables, MAC tables, and \nhandling key negotiations are considered part of control plane traffic. If this traffic is not \nproperly protected, it may be vulnerable to malicious activities that could disrupt network \noperations, lead to traffic redirection, bandwidth exhaustion, or denial of service. \n \n To prevent such issues, IP Router shall implement control plane policing mechanisms to \nmonitor, filter, and rate-limit control plane traffic, thereby ensuring the stability and security \nof the network.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 52,
+    "page_end": 52
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.2",
+    "title": "NAPT (Network Address Port Translation) services support",
+    "body": "If IP Router supports NAPT services, it shall have protection mechanism against possible \nattacks such as NAT Traversal attacks, Pin hole attacks and NAT Slipstreaming Etc.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 52,
+    "page_end": 52
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.3",
+    "title": "Access Banners",
+    "body": "IP Router shall provide the requirement of banner displayed prior to the establishment \ndialogue for a session. Before establishing a user session, IP Router shall display an advisory \nwarning message regarding unauthorized use of IP Router",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 52,
+    "page_end": 52
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.4",
+    "title": "Inter \u2013VLAN Routing support",
+    "body": "IP Router shall not allow Inter \u2013VLAN routing functionality by default. It shall be enabled only \nthrough permitted configuration by administrator.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 52,
+    "page_end": 52
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.5",
+    "title": "Routing updates security",
+    "body": "For Inter AS routing updates, facility shall exist in IP Router for administrative accept /reject \nrouting updates to prevent Routing table poisoning attacks. \n3.1.6 Avoidance of Routing Loops\n\nITSAR No: ITSAR201012512                                                                                     Page 53 of 83 \n \nRequirement: \n \nIP Router shall implement routing loop prevention mechanisms such as split horizon, poison \nreverse, hold down timers etc. \n \nRef: RFC such as RFC 4271, RFC 2328 etc.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 52,
+    "page_end": 53
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.7",
+    "title": "Avoidance of Layer 2 Loops",
+    "body": "If the Router support layer 2 forwarding/interface, then the router shall support STP \nsecurity mechanisms, including BPDU guard, root guard, and loop guard, to mitigate STP \nattacks such as rogue bridge insertion. \n \n[Reference: IEEE 802.1D, IEEE 802.1Q & IEEE 802.1w]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 53,
+    "page_end": 53
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-8",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.8",
+    "title": "Traffic Shaping and Rate Limiting",
+    "body": "The IP Router shall provide traffic shaping and rate-limiting capabilities to manage \nbandwidth allocation on a per-port, per-VLAN, per VRF, or per-traffic-class basis. \n \n\u2022 \nCustomizable rate-limiting policies shall prevent individual devices or applications \nfrom consuming excessive traffic. \n\u2022 \nAdministrators shall have the ability to configure traffic shaping rules that \nprioritize critical traffic over less important network activity. \n[Reference: https://www.rfc-editor.org/info/rfc2698   & rfc8325]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 53,
+    "page_end": 53
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.9",
+    "title": "Multicast Listener Discovery (MLD) Security",
+    "body": "The IP Router shall include MLD snooping for IPv6 multicast traffic and IGMP snooping for \nIPV4 allowing only valid hosts to join multicast groups. It shall also support MLD filtering \nto block unauthorized or excessive multicast traffic from congesting the network. \n \n[Reference: https://www.rfc-editor.org/info/rfc4541 & section 2.1.2]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 53,
+    "page_end": 53
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.10",
+    "title": "Protection against ARP Cache Poisoning Attacks",
+    "body": "\u201cIP Router shall support mechanisms such as Dynamic ARP inspection, TARP, SEND, \nmonitoring tools for ARP/NDP traffic and detect anomalies like rapidly changing IP-MAC\n\nITSAR No: ITSAR201012512                                                                                     Page 54 of 83 \n \naddress associations, indicating potential ARP/NDP poisoning attempts, packet filtering \netc. to ensure that only legitimate ARP/NDP packets to be processed and forwarded. \n \n3.1.11DHCP Snooping Security with Detailed Event Logging \nRequirement: \n \nThe IP Router shall log all DHCP snooping events, including valid and invalid DHCP \nresponses, unauthorized DHCP servers, and suspicious activities like DHCP starvation \nattempts. Logs shall capture the MAC address, IP address, and interface associated with \neach DHCP event as applicable. \n \n \n3.1.12SNMP Trap/Info and Syslog for Security Violations \n \nRequirement: \nThe IP Router shall support SNMP traps/info and syslog for real-time notifications of \nsecurity violations, including unauthorized access and configuration changes. SNMP \nmessages must be sent over SNMPv3 with encryption, and Syslog messages must utilize a \nsecure channel. Additionally, the IP Router shall allow for customized security alert \nthresholds to prioritize critical events \n \n[Reference: https://www.rfc-editor.org/info/rfc5590]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "url",
+        "label": "Ref",
+        "locator": "https://www.rfc-editor.org/info/rfc7513"
+      }
+    ],
+    "page_start": 53,
+    "page_end": 54
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-13",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.13",
+    "title": "Protection against Routing Table Poisoning Attacks",
+    "body": "The IP Router shall support mechanisms to detect and mitigate Routing Table Poisoning \nattacks. It shall ensure routing stability by rejecting invalid routing updates and maintaining \naccurate routing information. The IP Router shall support route filtering and policy-based \nrouting to control the acceptance of routing updates. Additionally, the IP Router shall provide \nthe capability to restrict routing information propagation on User Network Interfaces (UNI). \n \n3.1.14Protection against BGP Hijacking \n \nRequirement: \n \nThe IP Router shall support BGP Prefix origin validation to ensure that the origin AS of route \nis valid for the advertised routes. The IP Router shall maintain an Origin Validation database \nconsisting of static and dynamic entries (VRP or Validated ROA Payload) for the purposes of \ndetermining the origin validation state of received BGP routes. The IP Router shall support\n\nITSAR No: ITSAR201012512                                                                                     Page 55 of 83 \n \nthe RPKI-RTR protocol over TCP/IPv4 or TCP/IPv6 to learn Dynamic VRP entries. The \ncommunication between the IP Router and the validator cache shall be protected as per the \nrequirements specified in RFC 8210. \n \n[Ref RFC 8210, RFC 6480]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 54,
+    "page_end": 55
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-1-15",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-1",
+    "clause_id": "3.1.15",
+    "title": "Routing Protocol Security",
+    "body": "The IP Router shall support cryptographic authentication for interior and exterior routing \nprotocols, in accordance with Table 1 of the latest \u201cCryptographic Controls for Indian Telecom \nSecurity Assurance Requirements (ITSAR)\u201d document. The IP Router shall also support \npassive interfaces to prevent the transmission of routing protocol updates on designated \ninterfaces. Additionally, the IP Router shall avoid the options for vulnerable protocol versions \n(such as RIPv1, OSPF type 0/type 1 authentication, EIGRP with null/plain text authentication \nor any similar scenario.) \nNote: Use of MD5 is allowed only if the latest RFC of the protocol does not support any other \ncryptographic method permitted by the latest ITSAR for Cryptographic Control. \n \n \n\n(Applicable if APIs are supported, including APIs towards MANO)",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "url",
+        "label": "Ref",
+        "locator": "https://www.rfc-editor.org/info/rfc7416"
+      }
+    ],
+    "page_start": 55,
+    "page_end": 55
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-2-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-2",
+    "clause_id": "3.2.1",
+    "title": "The client and authorization servers shall mutually authenticate",
+    "body": "APIs shall only allow themselves to be accessed by authorized users. One solution for \nauthorizing access is the use of OAuth2.0 with access token. The client shall authenticate the \nresource server and vice versa.                     \n \n[Ref:  1) ETSI GS NFV-SEC 022 V2.7.1 Section 4.3   2) ENISA NFV Security in 5G - Challenges \nand Best Practices (Feb 2022), BP-T23, BP-P1] \n3.2.2Authentication of the Request Originator \n \nRequirement: \n \nBefore accepting the token as valid, the resource server shall authenticate the originator of \nthe request as the legitimate owner of the token. The token shall bound to the subject through \nthe subject Identifier, which shall ensure that the token has been provided for this consumer. \n \n\n\nITSAR No: ITSAR201012512                                                                                     Page 56 of 83",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      }
+    ],
+    "page_start": 55,
+    "page_end": 56
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-2-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-2",
+    "clause_id": "3.2.3",
+    "title": "Requirements for client credentials",
+    "body": "a) The client credentials shall be stored in a secure and tamper-resistant location or \nstored encrypted with the key protected in a tamper-resistant location. \nb) The client credentials shall not be included in the source code and software packages. \nc) The client credentials shall be installed in the client in a secure way, eliminating any \npossibility of gaining access to these credentials during installation. \nd) The client credentials shall be possible for the authorization server to revoke the client \ncredentials. \n \n[Reference: 1) ETSI GS NFV-SEC 022 V2.7.1 Section 4.3 2) ENISA NFV Security in 5G - \nChallenges and Best Practices (February 2022), BP-T23] \n3.2.4Access Token shall be signed \n \nRequirement: \n \nThe access token shall be signed to detect manipulation of the token or production of fake \ntokens. Access tokens shall be secured with digital signatures or Message Authentication \nCodes (MAC) based on JSON Web Signature (JWS) or equivalent. It shall be possible to encrypt \nthe content of the access token. \n \n \n3.2.5Format of Access Token  \n \nRequirement: \n \nThe access token shall be defined in a standard format (such as SAML or JWT or equivalent).  \n \n[Reference: ETSI GS NFV-SEC 022 V2.7.1 Section 4.3] \n3.2.6Access tokens shall have limited lifetimes \n \nRequirement: \n \nThe access token shall include a claim for the expiration time (expiration).  \n \n \n3.2.7Access tokens shall be restricted to a particular number of operations\n\nITSAR No: ITSAR201012512                                                                                     Page 57 of 83 \n \nRequirement: \n \nThere shall be a restriction on the number of operations that an access token can perform in \norder to mitigate the replay attack by a malicious client. \n \n \n \n3.2.8Access token shall be bound to the intended resource server. \n \nRequirement: \n \nThe access token shall include a claim for the device ID of the Service Producer (audience). By \nusing token binding, a client can enforce the use of a specified external authentication \nmechanism with the token. \n \n \n3.2.9Tokens shall be bound to the client ID \n \nRequirement: \n \nThe access token shall include a claim for the device ID of the Service Consumer (subject) \nwhich is the \"Client ID.\" \n \n \n3.2.10Token Revocation  \n \nRequirement: \n \nToken Revocation shall be possible. Unbound tokens shall not be used under any \ncircumstance. The authorization server shall provide a mechanism for token revocation. If \nnot, the lifetime of the Access token shall be kept very short, or the access token shall be single \nuse. If a scheme to bind access tokens to the underlying transport layer relies on non-standard \nextensions, and those extensions are not available, the system shall fail securely, preventing a \nbid-down attack. \n \n \n\nITSAR No: ITSAR201012512                                                                                     Page 58 of 83",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 022 V2.7.1 Section 4.3"
+      }
+    ],
+    "page_start": 56,
+    "page_end": 58
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-3-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-3",
+    "clause_id": "3.3.1",
+    "title": "Mutual authentication within SDN",
+    "body": "There must be mutual authentication between the controller and the switching/routing \nentities in SDN.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV SEC 001 V1.1.1 (2014-10) clause 6.1.3.1.1"
+      }
+    ],
+    "page_start": 58,
+    "page_end": 58
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-3-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-3",
+    "clause_id": "3.3.2",
+    "title": "Centralized Log Auditing",
+    "body": "All the SDN elements shall submit security events (e.g. authentication, authorization and \naccounting, login attempts, administration functions and configurations etc) as defined in Log \ntable in Ch 2.5.2 to a centralized platform, which shall monitor and analyses in real time the \nmessages for possible attempts at intrusion. \n \n[Reference: ENISA NFV Security in 5G - Challenges and Best Practices (Feb 2022), BP-T17] \nNote: The parameters/features that are required to be configured/enabled for successful \ntesting are to be made available in the system/DUT in fulfillment of this clause. \n3.3.3SDN controller and associated SDN communications  \n Requirement:  \n \nAn SDN controller shall always communicate with its associated SDN resources using the \nSecure cryptographic controls prescribed in Table1 of the latest document \u201cCryptographic \nControls For Indian Telecom Security Assurance Requirements (ITSAR)\u201d only. \n  \n[Reference: ETSI GS NFV-EVE 005 Section 6.1, REC#1] \n3.3.4Prevent attacks via forwarding plane  \n \nRequirement:  \n \nThere shall be mechanisms to prevent attacks mounted via the Forwarding Plane against SDN \nswitches and controllers.  OEMs shall submit the list of measures taken to prevent \nreconnaissance attacks, DoS and resource exhaustion attacks and vulnerability exploits. \n \n[Reference: ETSI GS NFV-EVE 005 Section 6.2, REC#1]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 58,
+    "page_end": 58
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-3-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-3",
+    "clause_id": "3.3.5",
+    "title": "Prevent attacks via control network",
+    "body": "ITSAR No: ITSAR201012512                                                                                     Page 59 of 83 \n \n \na) There shall be mechanisms to mitigate attacks from the control network. TLS 1.2 or \nhigher shall be used to protect integrity.  \nb) There shall be High-Availability (HA) controller architecture.  \nc) The configuration of secure and authenticated administrator access to controllers shall \nbe enabled.  \nd) Role-Based Access Control policies shall be implemented for controller administrators.   \n[Reference: ETSI GS NFV-EVE 005 Section 6.2, REC#2]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 58,
+    "page_end": 59
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-3-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-3",
+    "clause_id": "3.3.6",
+    "title": "Prevent attacks via SDN controller's Application Control Interface",
+    "body": "a) There shall be mechanisms to mitigate attacks via the SDN Controller's Application \nControl Interface such as TLS 1.2 or higher shall be used to secure northbound \ncommunications and secure controller management.  \nb) The SDN systems shall be configured to validate flows in network device tables against \ncontroller policy.             \n \n[Reference: ETSI GS NFV-EVE 005 Section 6.2, REC#3] \n3.3.7Prevent attacks via virtualized environment  \n \nRequirement:    \n                                        \nThere shall be mechanisms to mitigate attacks against controllers and switches via the \nVirtualized environment. OEMs shall submit the list of measures taken to prevent such \nattacks.                                                   \n \n[Reference: ETSI GS NFV-EVE 005 Section 6.2, REC#4] \n3.3.8Northbound Applications \n \nRequirement: \n \na) Northbound applications, including the orchestrators, shall not be assigned admin level \naccess to the controllers.  \nb) The identity of northbound applications shall be confirmed through certificates. \n3.3.9SDN security management \n \nRequirement:\n\nITSAR No: ITSAR201012512                                                                                     Page 60 of 83 \n \n \na) The controls below shall be applied if message bus technology for communication \nbetween SDN elements is used.  \ni) \nA strong mechanism to authenticate the integrity of messages must be deployed \nbetween the \u2018publisher\u2019 and \u2018producer\u2019 over the message bus. \nii) No messages shall be accepted or processed by the message broker or \u2018consumer\u2019 \nsystems from unknown, \u2018fake\u2019 or unauthenticated users. \niii) The communications shall be secured using TLS 1.2 and above security or certificates \nwhere supported (e.g. Kafka). \niv) The message bus shall be monitored for any unauthenticated messages or \u2018fake\u2019 or \ndefault usernames and a security alarm raised for investigation. \nb) The security functionality shall be deployed that identifies potential attacks on any SDN \nelements. Any security functionality shall provide automated alarms and the ability to \nchange the network or element configuration to mitigate the attack. \nc) A high availability architecture shall be implemented for key SDN components (e.g. SDN \nControllers) to ensure operational service is maintained. The design shall include \nprimary and secondary IP links with, where possible, diverse routing to allow for single \npoint of network failure. \nd) Any changes to network, service and virtual environments shall be restricted to the \norchestrator. The SDN Controller and the VNFM/CNFM and VIM/CISM shall have \nadditional controls applied to them to restrict such access for normal operation. \nRestricting the SDN Controller and the VNFM/CNFM and VIM/CISM will prevent the \napplication of rules and changes that may break policy and rules during deployment of \nservice templates. \ne) The orchestration layer and SDN must be architected so that SDN networks and NFV \nenvironments are not operationally dependent on the orchestration or MANO layer to \nmaintain operating services under circumstances that may render the orchestration \nplatform unavailable. \n \n[Reference: ENISA NFV Security in 5G - Challenges and Best Practices (Feb 2022), BP-T22] \n\n \n(For Cloud Native Routers, Virtual Routers or any router implementation which may use \norchestrator) \n3.4.1Instantiation of MANO components \n \nRequirement:\n\nITSAR No: ITSAR201012512                                                                                     Page 61 of 83 \n \nThe MANO system shall allow instantiation of MANO components and managed entities, the \nNFVIs, only at explicit geographic locations. It may be enforced through attribute-based \naccess control and attribute based or multi-factor authentication (where location is one of the \nbehavioral factors).  \n3.4.2Message handling in MANO \n \nRequirement: \n \nThe transmitter of a message shall provide means that will allow for the determination of any \nmodification, deletion, insertion, or replay has occurred. The transmitting party shall enable \na complete message and session integrity service. \n \n[Ref\u2013 ETSI GS NFV-SEC 014 V3.1.1 Section 6] \n3.4.3Data Transfer in MANO \n \nRequirement: \n \nData transferred over any internal interface of MANO shall be protected using the Secure \ncryptographic controls prescribed in Table1 of the latest document \u201cCryptographic Controls \nfor Indian Telecom Security Assurance Requirements (ITSAR)\u201d only.  \n \n[Ref\u2013 ETSI GS NFV-SEC 014 V3.1.1 Section 6] \n3.4.4Centralized log auditing \n \nRequirement: \n \nAll the MANO elements shall submit security events (e.g. authentication, authorization and \naccounting, login attempts, administration functions and configurations) to a centralized \nplatform, which shall monitor and analyze in real time the messages for possible attempts at \nintrusion.                            \n \n \n3.4.5. VIM connectivity to virtualization layer \n \nRequirement:              \n            \nThe connectivity between the VIM and the virtualization layer shall support a secure access \nprotocol (e.g. IPSec, TLS) to protect against the eavesdropping of password information. It is \nalso required that the secure access shall support mutual authentication before allowing any \nO&M connectivity.\n\nITSAR No: ITSAR201012512                                                                                     Page 62 of 83 \n \n \n[Reference: ENISA NFV Security in 5G - Challenges and Best Practices (Feb 2022), BP-T24] \n\n(Applicable for Virtual, Cloud Native and Cloud Managed Routers) \n3.5.1.VNF/CNF network security profile \n \nRequirement: \n \na) Each VNF/CNF supporting VNFC functions shall have a predefined network security profile \ndescribing its requirements for vNICs, ports, port group, VLANs and the requirement for \ninternal VXLAN connections. \nb) The security profile shall also define the vNIC firewall rules related to protocols (port \nnumbers) that need to be supported on each VLAN or VXLAN connection. There shall never \nbe a requirement for all ports to be open, particularly on external standard-based interfaces \n(e.g. GTP). \n3.5.2.VNF/CNF Host Spanning  \n \nRequirement:  \n \na) All control plane data in transit between hosts shall be sent over an encrypted and \nauthenticated channel using the protocols as prescribed in Table1 of the latest document \n\u201cCryptographic Controls for Indian Telecom Security Assurance Requirements (ITSAR).\u201d.  \nb) User plane traffic between hosts should be protected.  \nc) The system shall prevent and detect unauthorized VNF/CNF host spanning.  \n \n \n3.5.3.Input validation \n \nRequirement:   \n \na) The VNF/CNF must implement the following input validation controls:  \ni) Size (length) of all input shall be checked.  \nii) Large-size input that can cause the VNF/CNF to fail shall not be allowed. If the input is \na file, the VNF /CNF API must enforce a size limit. \niii) Input that contains content or characters inappropriate to the input expected by the \ndesign shall not be permitted. Inappropriate input, such as SQL expressions shall not \nbe allowed.\n\nITSAR No: ITSAR201012512                                                                                     Page 63 of 83 \n \n \n3.5.4.Key Management and security within cloned images \n \nRequirement: \n \nCloned images shall not possess cryptographic key pairs utilized by their original image. \nPropagation of two or more images with the same key pairs immediately cancels out the \nnotion of utilizing key pairs for the purpose of establishing identity. \n \n \n3.5.5.Encrypted Data Processing \n \nRequirement:  \n \na) \nSensitive data shall only be decrypted or handled in an unencrypted format in \nVNFs/CNFs on trusted and well-known hosts. \nb) \nIt shall be possible to further restrict VNFs/CNFs on a single host depending on \nwhether they handle decrypted sensitive data.   \nc) \nThese controls shall be verified by secure hardware backed attestation of the health \nand security of the host.  Controls shall be verified and enforced at boot time and each \ntime a function is migrated.  \nd) \nThe system shall prevent and detect unauthorized data manipulation and leakage \n(e.g., modification of VNF/CNF images, instantiating parallel VM(s) on same physical \nCPU).  \n \n3.5.6.GVNP Life Cycle Management Security \n \nRequirement:  \n \na) VNF shall authenticate VNFM when VNFM initiates a communication to VNF. \nb) VNF shall be able to establish securely protected connection with the VNFM. \nc) VNF shall check whether VNFM has been authorized when VNFM access VNF's API. \nd) VNF shall log VNFM's management operations for auditing. \n \n[Reference: 3GPP TS 33.818-17.1.0. Section 5.2.5.5.7.1]  \n \nNote: This test case is optional when the VNF and VNFM belongs to the same VNF vendor. If \nthe VNF and VNFM belongs to the same VNF vendor and the interface between VNF and VNFM \nis proprietary interface, the API level authorization is not needed\n\nITSAR No: ITSAR201012512                                                                                     Page 64 of 83 \n \n3.5.7.Instantiating VNF from trusted VNF image \n \nRequirement:  \n \nA VNF shall be initiated from one or more trusted images in a VNF package. The VNF image(s) \nshall be signed by an authorized party. The authorized party is trusted by the operators. \n \n[Reference: 3GPP TS 33.818-17.1.0. Section 5.2.5.5.7.3] \n3.5.8.Inter-VNF and intra-VNF Traffic Separation  \n  \nRequirement:   \n \nThe network used for the communication between the VNFCs of a VNF (intra-VNF traffic) and \nthe network used for the communication between VNFs (inter-VNF traffic) shall be separated \nto prevent the security threats from the different networks affecting each other.  \n  \n[Reference: 3GPP TS 33.818-17.1.0 Section 5.2.5.5.8.5.2]  \n3.5.9.Security functional requirements on virtualization resource management  \n  \nRequirement:   \n \na) \nTo prevent a compromised VIM from changing the assigned virtualized resource, \nthe VNF shall alert to the OAM. For example, when an instantiated VNF is running, a \ncompromised VIM can delete a VM which is running VNFCI, and the VNF shall alert \nthe OAM when the VNF cannot detect a VNFC message. \nb) \nA VNF shall log the access from the VIM.  \n  \n[Reference: 3GPP TS 33.818 v17.1.0 Section 5.2.5.6.7.2 2) ENISA NFV Security in 5G - \nChallenges and Best Practices (February 2022)] \n3.5.10.VNF package and VNF image integrity   \n  \nRequirement:   \n \n1) VNF package and the image shall contain integrity validation value (e.g. MAC).  \n2) VNF package shall be integrity protected during onboarding and its integrity shall be \nvalidated by the NFVO.  \n  \n[Reference: 3GPP TS 33.818- 17.1.0 Section 5.2.5.5.3.3.5.1 2) ENISA NFV Security in 5G - \nChallenges and Best Practices (February 2022), BP-T2]\n\nITSAR No: ITSAR201012512                                                                                     Page 65 of 83 \n \n3.5.11.Proper image management of VM images must be done \n  \nRequirement:  \n \nImages shall be carefully protected against unauthorized access, modification, and \nreplacement by both systems and human actors. \n \na) Cryptographic checksum protection shall be used to detect unauthorized changes to \nimages and snapshots.  \nb) Strict control around access, creation and deployment of images/instances shall be \nimplemented. Such activities shall be recorded for audit purposes. \n \n  [Reference: ENISA Security Aspects of Virtualization (Feb 2017) G-07, PG 37, OS-01, OS-02] \n3.5.12.Secrets in NF Container/VM Image  \n  \nRequirement:  \n \nThe VNF/CNF images shall not be packaged with embedded secrets such as passwords or \ncredentials, or any other critical configuration data. \n  \n[Reference: 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.28]     \n3.5.13.Container image authorization  \n \nRequirement:   \n \nPublic cloud service provider shall give an undertaking that geo-fencing has been enabled so \nthat container images can only run on particular platforms. \n[Reference: CNCF CLOUD NATIVE SECURITY WHITEPAPER Ver 2.0] \n\n(Applicable to Virtual Routers, Cloud Managed Router or any router implementation which \ninvolves VMs) \n \n3.6.1Secure crash measures for VMs running on hypervisors \n  \nRequirement:  \n \n The following clauses must be satisfied: \n \na) Hypervisors shall ensure that in the event of the crash of a VNF component instance, all file\n\nITSAR No: ITSAR201012512                                                                                     Page 66 of 83 \n \nreferences, hardware pass-through devices, and memory are safe from access by \nunauthorized entities.  \nb) If the application running within the VM crashes, but not the VM itself, the hypervisor shall \nensure that no changes to the existing authorizations are made. \nNOTE: The hypervisor might be unaware that the application within the VM has crashed. \nc) In the event of a crash, arrangements shall be made for the relevant NFV instance to wipe \nthe remote storage (e.g. the VNF Manager might instruct the Virtualization Infrastructure \nManager to request this). \nd) If the VNF component instance is using swap storage, it shall be marked as such and the \nhypervisor ought to wipe it in the event of a crash. \n \n[Reference: ETSI GS NFV SEC 001 V1.1.1 (2014-10) clause 6.4] \n3.6.2Memory Introspection \n \nRequirement: \n \na) An NFV environment shall use a virtualization platform which prevents one function from \ninspecting memory of other functions.  \n \nb) Delegated administrator roles shall be used to ensure that administrators do not have the \nability to inspect memory of functions except under exceptional circumstances such as for \nnetwork forensics. \n \nc) The system shall manage the hypervisor to enforce network security policies.  This includes, \nbut is not limited to, ensuring that: - \ni. \nVMs are isolated from each other \nii. \nApplications shall be prevented from accessing each other\u2019s memory spaces, \niii. \nVMs shall be prevented from accessing the memory of another VM,  \niv. \nKeys used to encrypt the memory shall be kept under hypervisor control, \nv. \nHypervisors shall not be allowed to write directly to memory, \nvi. \nHypervisors shall not be allowed to bypass normal memory access controls and \nsecurity within the VNF/VM, \nvii. \nHypervisors shall not be allowed to change data within a 3GPP VNF at run-time. \n \n[Reference: 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.8] \n\n(Applicable to Cloud Native Routers or any router implementation which involves containers) \n3.7.1Container breakout\n\nITSAR No: ITSAR201012512                                                                                     Page 67 of 83 \n \n  \nRequirement: \n \na) The virtualization layer shall provide capabilities to limit the impact on co-hosted \ncontainers caused by a rogue container escaping its isolation. One of the commonly \npracticed security controls is to enforce strict resource limits on container usage, \nwhich helps in preventing resource starvation due to an attack by a rogue container. \n \nb) The virtualization layer shall enforce the principle of \u2018least privilege\u2019 which ensures \nthat no containers run with a privilege higher than what is actually required. \n  \n[Reference:  1) 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.27 2) ENISA NFV Security in 5G - \nChallenges and Best Practices (Feb 2022) BP-T31]     \n3.7.2Container Platform Integrity \n \nRequirement:  \n \nThe following shall be implemented to ensure the integrity of the container platform \n \na) The Kubernetes cluster shall be hardened against known attacks through suitable \nconfigurations.  The Container Platform\u2019s Kubernetes cluster shall be hardened by \nfollowing security guidelines and by running appropriate tools. \nb) Opening up direct access to worker nodes shall not be resorted.  \nc) Worker node subnets shall be on private subnets (no access to the Internet) unless \nexplicitly required (e.g., web server). \nd) Container platform \ninformation \nand verified firmware and configuration \nmeasurements that are retained within an attestation service shall be used for policy \nenforcement. It shall also be possible to label worker nodes in the database with key \nvalue attributes \n \n[Reference: NSA-CISA Security Guidance for 5G Cloud Infrastructures Part IV: Ensure Integrity \nof Cloud Infrastructure (2021)]  \n3.7.3Container Image Hygiene  \n \nRequirement: \n \nThe following best practices shall be implemented  \n(a) Multi-stage builds shall be used to create minimal images. Container images shall be \ndevoid of build tools and other extraneous binaries. \n(b) Container images shall be regularly scanned for any vulnerabilities\n\nITSAR No: ITSAR201012512                                                                                     Page 68 of 83 \n \n(c) Container shall not run as root. \n \n[Reference: NSA-CISA Security Guidance for 5G Cloud Infrastructures Part IV: Ensure Integrity \nof Cloud Infrastructure (2021)]     \n3.7.4Securely Isolate Network Resources (Pod Security) \n \nRequirement:  \n  \na) Pods with containers configured to run as privileged shall be rejected using the \ntechnical controls and policies provided by the container orchestration platform. \nb) Container shall not allow processes to run as root \nc) Container orchestration platforms shall provide technical controls and policies to \nprevent privilege escalation. \nd) Container orchestration platforms shall provide technical controls and policies to \nrestrict directories used by host Path and ensure that those directories are read only. \ne) Critical Containers shall be cryptographically isolated using TEEs \n \nNote: The parameters/features that are required to be configured/enabled for successful \ntesting are to be made available in the system/DUT in fulfillment of this clause. \n \n[Reference: NSA-CISA Security Guidance for 5G Cloud Infrastructures Part II: Securely Isolate \nNetwork Resources, 2021]     \n3.7.5Runtime security \n  \nRequirement:  \n \nPermitted sys calls shall be restricted to an allow-list to decrease the application's attack \nsurface. \n  \n[Reference:  NSA-CISA Security Guidance for 5G Cloud Infrastructures Part II: Securely Isolate \nNetwork Resources,2021]     \n3.7.6Real-time threat detection and incident response  \n \nRequirement:  \n \n a) Attestation services shall be used to verify configuration policy and container metrics (e.g., \nhash of files, time to execute a module) at both boot and run times. \n \n[Reference:  NSA-CISA Security Guidance for 5G Cloud Infrastructures Part II: Securely Isolate \nNetwork Resources,2021]\n\nITSAR No: ITSAR201012512                                                                                     Page 69 of 83 \n \n     \n\n(Applicability of clauses are based on the router implementation)",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ENISA NFV Security in 5G - Challenges and Best Practices (Feb 2022), BP-T17"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "3GPP TR 33.848-0.11.0 Section 5.15"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ONAP- VNF API security requirements, October 2022"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 003 V1.1.1 Section 4.4.3.3.1"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "3GPP TR 33.848-0.11.0 Section 5.16"
+      }
+    ],
+    "page_start": 59,
+    "page_end": 69
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.1",
+    "title": "CPU Pinning",
+    "body": "When a VM instance is created, the vCPUs are, by default, not assigned to a particular host \nCPU. Certain workloads require real-time or near real-time behavior viz., uninterrupted \naccess to their cores. For such workloads, CPU pinning shall be possible to bind an instance\u2019s \nvCPUs to a particular host\u2019 cores or SMT threads. \n \nNote:  It is possible for OEM to demonstrate this clause with an example of CPU pinning. \n \n[Reference: GSMA NG.133 - Cloud Infrastructure Reference Architecture V 1.0, Section 2.3.2]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 69,
+    "page_end": 69
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.2",
+    "title": "Workload Placement",
+    "body": "Affinity Rule: It specifies workloads that shall be hosted on the same computer node. \nNon-Affinity Rule: It specifies workloads that shall not be hosted on the same computer node. \nIt shall be possible to segregate workloads based on server groups (affinity and non-affinity \ngroups)   \nNote:  It should be possible for OEM to demonstrate this clause with examples \n \n[Reference: GSMA NG.133 - Cloud Infrastructure Reference Architecture]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 69,
+    "page_end": 69
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.3",
+    "title": "SR-IOV and DPDK Considerations",
+    "body": "Acceleration techniques like DPDK, SR-IOV usually bypasses security protections. Measures \nshall be taken to ensure security when these technologies are employed to accelerate network \npacket processing. \n \nNote: OEM shall give the list of measures which shall be verified",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 69,
+    "page_end": 69
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.4",
+    "title": "Hardware-Based Root of Trust (HBRT)",
+    "body": "ITSAR No: ITSAR201012512                                                                                     Page 70 of 83 \n \na) The host system shall include an HBRT or Trusted Platform Module (TPM) as Initial \nRoot of Trust. The HBRT shall be based on hardware-based TPM or equivalent \nhardware root of trust (e.g., Secure Element including TPM functionalities, HSM \nincluding TPM functionalities). \n \nb) The host system HBRT shall be able to provide isolated instances of the HBRT \ncapabilities for individual workloads. \n \nc) The host system HBRT shall include a hardware-based compute engine to be used by \nthe workloads for cryptographic and security functionality. \n \n[Reference: ETSI GS NFV-SEC 012 V3.1.1 (2017-01) Sec 8.10]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 69,
+    "page_end": 70
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.5",
+    "title": "Core Hardware -HBRT",
+    "body": "(a) The HBRT shall be both physically and electronically tamper-resistant. \n(b) The HBRT shall be both physically and electronically tamper-evident. \n(c) The HBRT physical and software interfaces between the HBRT and other hardware \ncomponents of the host system to which it directly communicates shall be protected \nfrom eavesdropping, manipulation, replay or similar attacks. \n(d) It shall be possible to restrict the booting procedure if assistance from the HBRT is not \navailable or the HBRT currently does not contain valid cryptographic material. \n(e) Any tampering to the HBRT shall lead to detectable degradation of its function. \n(f) The HBRT shall be (physically and/or logically) bound to the host system, so that any \nattempt to remove the HBRT will be detected and prevent normal operation of the host \nsystem. \n(g) The HBRT shall include an Immutable Unique Identification value physically linked to \nthe physical root of trust that can be used as identification of the platform. This value \nshall be stored in a shielded location protected from unauthorized use and disclosure. \n(h) The HBRT shall provide capabilities to allow itself to be part of an attestation function. \nNote: OEM shall submit an undertaking along with Explanatory Note \n \n[Reference: ETSI GS NFV-SEC 012 V3.1.1 (2017-01) Sec 5.1]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 70,
+    "page_end": 70
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.6",
+    "title": "Trusted computing technologies",
+    "body": "Silicon-based security functionality (for example Intel TXT, SGX, AMD SEV or ARM Trust zone) \nshall be implemented with a TPM that stores measurements of the entire hypervisor or CIS\n\nITSAR No: ITSAR201012512                                                                                     Page 71 of 83 \n \nstack and boot process to provide a trusted hardware platform.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 70,
+    "page_end": 71
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.7",
+    "title": "Direct access to memory",
+    "body": "The host system shall be able to deny direct access to memory to particular hardware \nresources.  \n \n      \n3.8.8  Monitoring of resource usage at both VNF infrastructure (VNFI) and level of \nguest VNFs \n \nRequirement: \n \nMonitoring shall be put in place at both the infrastructure level and the level of guest VNFs. \nThese two layers will require interfaces with the management & orchestration system to \nconsume monitoring information, then act on it accordingly.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV-SEC 012 V3.1.1 section 8.12"
+      },
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "ETSI GS NFV SEC 001 V1.1.1 (2014-10) clause 6.5.5"
+      }
+    ],
+    "page_start": 71,
+    "page_end": 71
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-9",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.9",
+    "title": "Time Synchronization",
+    "body": "Given that token expiration is a component of Identity and Access Management, time \nsynchronization among the servers is critical and hence shall be implemented. \n \nNote: This clause requires IAM for testing. The parameters/features that are required to be \nconfigured/enabled for successful testing are to be made available in the system/DUT in \nfulfillment of this clause. \n[Reference: ETSI GS NFV-SEC 002 V1.1.1 Section 5.10]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 71,
+    "page_end": 71
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-10",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.10",
+    "title": "Lifetime of entities",
+    "body": "It is important that the lifetime of Management and Orchestration entities shall be long, \nrelative to the lifetime of entities which they control, such as VNFs, and VNFCIs. \n \n[Reference: ETSI GS NFV-SEC 003 V1.1.1 Section 5.3.2]       \n3.8.11  Provisioning/Deployment\n\nITSAR No: ITSAR201012512                                                                                     Page 72 of 83 \n \n \nRequirement: \n \n(a) Regarding the provisioning of servers, switches, routers and networking, tools must \nbe used to automate the provisioning eliminating human error.  \n(b) The deployment tool is a sensitive component storing critical information \n(deployment scripts, credentials, etc.).  \nThe following rules must be applied: \ni) The boot of the server or the VM hosting the deployment tool must be protected \nii) The integrity of the deployment images must be checked, before starting deployment \niii) The deployment must be done through dedicated network (e.g., VLAN) \niv) When the deployment is finished, the deployment tool must be turned-off, if the tool is \nonly dedicated to deployment. Otherwise, any access to the deployment tool must be \nrestricted. \n \n[Reference: GSMA NG.133 Cloud Infrastructure Reference Architecture v1.0 Section: 6.3.6.1]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 71,
+    "page_end": 72
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-12",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.12",
+    "title": "Confidentiality and Integrity of communications",
+    "body": "a) It is essential to secure the infrastructure from external attacks. To counter this threat, \nAPI endpoints exposed to external networks shall be protected by either a rate-limiting \nproxy or web application firewall (WAF), and shall be placed behind a reverse HTTPS \nproxy.  \nb) It shall be ensured that integrity and confidentiality of all network communications \n(internal and external) by using Transport Layer Security (TLS) protocol Ver 1.2 or \nabove. \n[Reference: GSMA NG.133 Cloud Infrastructure Reference Architecture v 1.0]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 72,
+    "page_end": 72
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-13",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.13",
+    "title": "Securing 3rd Party Hosting Environments",
+    "body": "a) Sensitive information of virtualized NFs shall be confidentiality protected when using \na 3rd party environment (e.g., NFVI).   \nb) The system shall be able to monitor the attestation of 3rd party hosting environments. \n \nNote: The parameters/features that are required to be configured/enabled for successful \ntesting are to be made available in the system/DUT in fulfillment of this clause.\n\nITSAR No: ITSAR201012512                                                                                     Page 73 of 83 \n \n[Reference: 1)3GPP 33.848-17.1.0 V.0.11.0 Section 5.21 2)  ETSI GS NFV-SEC 010 V1.1.1 \n(2016-04) Section 6.9   3) ENISA NFV Security in 5G - Challenges and Best Practices (February \n2022) BP-T29]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 72,
+    "page_end": 73
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-14",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.14",
+    "title": "Isolation of VM\u2019s/Containers (VM and Hypervisor Breakout)",
+    "body": "a) The NFVI shall provide security isolation to minimize the impact of and detect \nhypervisor/VM breakout on a virtualized 3GPP NF. \nb) The system shall prevent and detect attacks that breakout from an attacked VNF \nthrough the virtualization layer to any other VNF or any other location.  \n \n[Reference: 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.22]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 73,
+    "page_end": 73
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-8-15",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-8",
+    "clause_id": "3.8.15",
+    "title": "Backend access Security",
+    "body": "The integrity of resources management requests coming from a higher orchestration layer to \nthe Cloud Infrastructure manage shall be validated and verified. \n \n[Reference: GSMA NG 126 Ver 3.0 Section 7.4.2] \n\n(Applicable for any router which includes Hypervisor/CIS with VM/Container as part of its \nimplementation. Applicable for both Hypervisor based VM with its VNF and CIS based Container \nwith its CNF)",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 73,
+    "page_end": 73
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.1",
+    "title": "Isolation of VM\u2019s (VM and Hypervisor Breakout)",
+    "body": "a) The NFVI shall provide security isolation to minimize the impact of and detect \nhypervisor/VM breakout on a virtualized IP Router NF. \nb) The system shall prevent and detect attacks that breakout from an attacked VNF \nthrough the virtualization layer to any other VNF or any other location.  \n \n[Reference: 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.22]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 73,
+    "page_end": 73
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.2",
+    "title": "Data synchronicity through network",
+    "body": "ITSAR No: ITSAR201012512                                                                                     Page 74 of 83 \n \nThe virtualized IP Router NFs shall be protected from distributed monitoring attacks.  The \nsystem shall dynamically assign VNF resources (e.g. memory address) to prevent long-term \ndata leakage and exposure and protect network resources.  \n \n[Reference: 3GPP TR 33.848-17.1.0 V.0.11.0. Section 5.25]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 73,
+    "page_end": 74
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.3",
+    "title": "Availability",
+    "body": "It shall be possible to replicate virtual machine/ containers into various zones and clusters to \nachieve high availability. \n \n[Reference: ETSI GS NFV-SEC 002 V1.1.1 Section 9]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 74,
+    "page_end": 74
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.4",
+    "title": "Token Generation",
+    "body": "The parameters relevant to the token, i.e., lifespan and key length shall be configurable during \nthe token generation. \n \n[Reference: ETSI GS NFV-SEC 002 V1.1.1 Section 5.2.2]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 74,
+    "page_end": 74
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.5",
+    "title": "Policies for workload placement in Retained data",
+    "body": "Retained Data collection, storage and query shall only take place within the country. An \nundertaking in this regard shall be submitted. \n \n[Reference: ETSI GS NFV-SEC 010 V1.1.1 (2016-04) Section 6.5]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 74,
+    "page_end": 74
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.6",
+    "title": "Validating the Topology of Virtualized Network Functions",
+    "body": "a) The topology of the Virtualized Network functions needs to be validated to ensure that \nthe connectivity of the whole network, including all its virtualized functions meets its \nsecurity policy. \n \nb) It also needs to be verified that any unauthorized connectivity shall not be present and \nthat it cannot be added by any unauthorized party.\n\nITSAR No: ITSAR201012512                                                                                     Page 75 of 83 \n \n \n[Reference\u2013 ETSI GS NFV SEC 001 V1.1.1 (2014-10) clause 6.1.2]",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 74,
+    "page_end": 75
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-9-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-9",
+    "clause_id": "3.9.7",
+    "title": "Network Address Translation",
+    "body": "Support for the private IP address to communicate with a host on the public network shall be \nprovided. \n \n[Reference\u2013 ETSI GS NFV-SEC 002 V1.1.1 Section 8.3]      \n\n(This whole section is applicable for routers supporting Wi-Fi access)",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 75,
+    "page_end": 75
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-1",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.1",
+    "title": "SSID Scanning",
+    "body": "The following requirement shall be met by a Wi-Fi capable network product: \n \ni. The network product shall not reveal sensitive information such as PINs or other \nsecurity details during SSID scans or potential attack scenarios.  \nii. Disguised feedback for unsuccessful attempts: DUT shall provide only generic \nerror messages or feedback to users, on unsuccessful attempts, without disclosing \nspecific reasons.  \niii. SSID hide/unhide Feature: Allow users the option to hide or unhide the SSID of \ntheir wireless network.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 75,
+    "page_end": 75
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-2",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.2",
+    "title": "Unused Physical and logical Interfaces Disabling",
+    "body": "The Wi-Fi capable Network product shall support the mechanism to verify all the physically \naccessible interfaces. Physically accessible Interfaces (including LAN ports) and logical \ninterfaces which are not under use shall be disabled by configuration so that they remain \ninactive even in the event of a reboot.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 75,
+    "page_end": 75
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-3",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.3",
+    "title": "Authentication Support - External",
+    "body": "If Wi-Fi capable Network product supports external authentication and the authentication \ncredentials are managed by external authentication servers, then the user authentication \ncredentials shall be protected and securely communicated between external authentication \nserver and the Wi-Fi capable network product.\n\nITSAR No: ITSAR201012512                                                                                     Page 76 of 83",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 75,
+    "page_end": 76
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-4",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.4",
+    "title": "Remote Management Standards for Connected Devices, Additional Features",
+    "body": "Remote management mechanisms for devices connected to the Wi-Fi capable network \nproduct including additional features like DDNS and UPnP, must adhere to the latest \nstandards available at the time security testing begins. These features should be disabled by \ndefault in the factory settings, with options for device Administrators to enable the specific \nfeatures through menu selection. Furthermore, these mechanisms should incorporate \nmutual authentication and encrypt management traffic to ensure security.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 76,
+    "page_end": 76
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-5",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.5",
+    "title": "Restricted reachability of services",
+    "body": "The Wi-Fi capable Network product shall restrict the reachability of services so that they can \nonly be reached on interfaces where their usage is required. OEM to map the essential \nservices required to be accessed from WAN side, LAN side to limit access to services only on \nneed / functionality basis. For Interfaces on which services are active, the reachability to be \nlimited to legitimate communication peers. One such Use-case scenario is to restrict web- \nmanagement access of Wi-Fi capable Network product to only LAN ports and not to permit \naccess on Wi-Fi, WAN side.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [
+      {
+        "type": "standard",
+        "label": "Ref",
+        "locator": "TEC 25848:2022 / TSDSI STD T1.3GPP 33.117-16.7.0 V.1.0.0. Section 4.3.2.2"
+      }
+    ],
+    "page_start": 76,
+    "page_end": 76
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-6",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.6",
+    "title": "Cryptographic Algorithm selection for Wi-Fi Access",
+    "body": "Wi-Fi capable Network product shall support WPA2-PSK with AES-128 or higher as default \nstandard. Other internationally accepted encryption standards stronger like AES-192 etc., \nmay also be made available with user choice selection. Weaker encryption options like \nWEP, WPS, TKIP etc., are not to be available for selection / configuration. \n \nAdditionally, WPA2 version must support PMF (Protected Management Frames). WPA2 must \nhave built in KRACK (Key Reinstallation Attack) Mitigation. Also, all the ciphers used must be \nin compliance with Table1 of the latest document \u201cCryptographic Controls for Indian \nTelecom Security Assurance Requirements (ITSAR)\u201d. All types of Wi-Fi capable Network \nproducts shall also support WPA3 and WPA shall not be supported.",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 76,
+    "page_end": 76
+  },
+  {
+    "id": "itsar_ip_router-2.0.0-3-10-7",
+    "standard_code": "ITSAR_IP_ROUTER",
+    "standard_version": "2.0.0",
+    "node_id": "itsar_ip_router-2.0.0-section-3-10",
+    "clause_id": "3.10.7",
+    "title": "Cryptographic Based Secure Communication on Wi-Fi Access",
+    "body": "The communication security dimension on Wi-Fi access ensures that information flows only\n\nITSAR No: ITSAR201012512                                                                                     Page 77 of 83 \n \nbetween the authorized end points (the information is not diverted or intercepted as it \nflows between these end points). IP Router shall support security mechanism to protect \nagainst well-known attacks like capture-decrypting, PIN detection, Key recovery, Key \nreinstallation attacks.\n\nITSAR No: ITSAR201012512                                                                                     Page 78 of 83 \n \nAnnexure-I \nDefinitions \n1. Anti-Spoofing: Anti Spoofing is a technique for identifying and dropping packets that \nhave a false source address. \n2. API: An API is a set of definitions and protocols for building and integrating application \nsoftware. In the context of Wi-Fi CPE, APIs can be used to manage and configure the \nWi-Fi CPE device remotely, integrate the Wi-Fi CPE with other network devices and \nservices and collect and analyze data from the Wi-Fi CPE. \n3. Bridge Protocol Data Unit (BPDU) is a message unit used in the Spanning Tree Protocol \n(STP) to share information between switches.  \n4. CNF: A CNF is a network function that is designed to be deployed in a cloud-native \nenvironment. CNFs are typically containerized and can be deployed on any cloud \nplatform. \n5. Confidential system internal data: that contains authentication data (i.e. PINs, \ncryptographic keys, passwords, cookies) as well as system internal data that is not \nrequired for systems administration and could be of advantage to attackers (i.e. stack \ntraces in error messages). \n6. Confidentiality: The state of keeping or being kept secret or private. \n7. Covert channel: An unintended or unauthorized intra-system channel that enables two \ncooperating entities to transfer information in a way that violates the system's security \npolicy but does not exceed the entities' access authorizations. \n8. Firewall: A firewall is a network security device that monitors traffic to or from the \nnetwork. \n9. Hold Down Timer in a router is a mechanism used in routing protocols to prevent \nrapid and unnecessary routing table updates by delaying the advertisement of a route \nwhen a link failure is detected, essentially pausing the router from accepting changes \nto a route for a specific period until the network appears stable again. \n10. Host path: In Kubernetes, a host Path volume means mounting a file or a directory \nfrom the node's host inside the pod. A Kubernetes host path is one of the volumes \nsupported by Kubernetes. \n11. Host system: collection of hardware, software and firmware making up the system \nwhich executes workloads \n12. Hypervisor: A software which acts as a bridge in between the Virtual Machines and \nthe Host machine. It converts all the operations from the Virtual Machines so that they \nwill be executable on the Host Machine CPU. \n13. KRACK:  KRACK is short for Key Reinstallation Attack. It is an attack that leverages a \nvulnerability in the Wi-Fi Protected Access 2 (WPA2) protocol, which keeps your Wi-\nFi connection secure.  \n14. NAT Slipstreaming is an attack technique that allows attackers to bypass a network's \nfirewall and Network Address Translation (NAT) mechanisms. By exploiting the NAT \nprocess, attackers can remotely access TCP/UDP services bound to a victim's machine. \nThis is achieved by tricking the NAT into opening an inbound connection. It tricks the \nALG processes to inadvertently create an inbound connection path from the internet \nto the internal network.\n\nITSAR No: ITSAR201012512                                                                                     Page 79 of 83 \n \n15. Network Service: composition of Network Function(s) and/or Network Service(s), \ndefined by its functional and behavioral specification. \n16. Normal user: Any user other than the admin users/similar privilege level users/root \nuser. \n17. Overt channel: Communications path within a computer system or network designed \nfor the authorized transfer of data. \n18. Platform: A computer or hardware device and/or associated operating system, or a \nvirtual environment, on which software can be installed or run. \n19. Pods: Pods are the isolated environments used to execute 5G network functions in a \n5G container centric or hybrid container/virtual network function design and \ndeployment. \n20. Poison Reverse is a routing protocol technique that prevents loops in computer \nnetworks that use distance vector routing protocols. \n21. SDN: SDN is a network architecture that separates the control plane from the data \nplane. This allows for more flexible and programmable networks. In the context of Wi-\nFi CPE, SDN can be used to centralize the management of multiple Wi-Fi CPE devices, \nautomate the provisioning and configuration of Wi-Fi CPE devices, optimize the \nperformance of the Wi-Fi network. \n22. Sensitive Data: data that may be used for authentication or may help to identify the \nuser, such as user names, passwords, PINs, cryptographic keys, IMSIs, IMEIs, MSISDNs, \nor IP addresses of the UE, as well as files of a system that are needed for the \nfunctionality such as firmware images, patches, drivers or kernel modules. \n23. Split horizon is a network protocol technique that prevents routing loops by stopping \na router from advertising a route back to the interface it was learned from. \n24. TEE: A Trusted Execution Environment (TEE) is an area in memory protected by the \nprocessor in a computing device. Hardware ensures confidentiality and integrity of \ncode and data inside a TEE. The code that runs in the TEE is authorized, attested, and \nverified. \n25. VM Image: A Virtual Machine Image is a fully configured Virtual Machine used to \ncreate a VM for deployment. \n26. VNF Image: It is a fully configured Network Function which is used to deploy the \nnetwork function in a virtualized environment. \n27. VNF Package: VNF Package is a ZIP file including VNFD, software images for VM, and \nother artifact resources such as scripts and config files \n28. Worker nodes: Worker nodes within the Kubernetes cluster are used to run \ncontainerized applications and handle networking to ensure that traffic between \napplications across the cluster and from outside of the cluster can be properly \nfacilitated. \n29. Workload: component of the NFV architecture that is virtualized in the context of a \nparticular deployment \n30. WPA2: WPA2 is a security protocol that is used to encrypt wireless communication. \nWPA2 is more secure than WEP and WPA. \n31. WPA3: WPA3 is the latest version of the Wi-Fi Protected Access security protocol. \nWPA3 is more secure than WPA2.\n\nITSAR No: ITSAR201012512                                                                                     Page 80 of 83 \n \n \nAnnexure-II \nAcronyms \n \n \n3GPP \n3rd Generation Partnership Project \nAAA Server \nAuthentication, Authorization, and Accounting Server  \nACL \nAccess Control List \nAES \nAdvanced Encryption Standard \nAPI \nApplication Programming Interface \nAS  \nAutonomous System \nBGP \nBorder Gateway Protocol \nBPDU \nBridge Protocol Data Unit \nCERT \nComputer emergency response teams \nCIS \nContainer Infrastructure Service \nCISM \nContainer Infrastructure Service Management \nCNF  \nCNFM \nCloud-Native Function \nContainerized Network Function Manager \nCWE \nCommon Weakness Enumeration \nDDOS \nDistributed Denial of Service \nDHCP \nDynamic Host Configuration Protocol \nDPDK \nData Plane Development Kit \neBPF XPD \nextended Berkley Packet Filter eXpress Data Path \nEIGRP \nEnhanced Interior Gateway Routing Protocol \nEMS \nElement management System \nETSI \nEuropean Telecommunications Standards Institute \nFIPS \nFederal Information Processing Standards \nFR \nFrame Relay \nHTTP \nHypertext Transfer Protocol \nHTTPS \nHypertext Transfer Protocol Secure \nIAM \nIdentity and Access Management \nICMP \nInternet Control Message Protocol \nJSON \nJavaScript Object Notation \nJWT \nJSON Web Token \nLD \nListener Discovery \nMAC \nMedia Access Control \nMAEC \nMulti Access Edge Cloud \nNAPT  \nNetwork Address and Port Translation \nNAT  \nNetwork Address Translation \nND \nNeighbor Discovery\n\nITSAR No: ITSAR201012512                                                                                     Page 81 of 83 \n \nNDP \nNeighbor Discovery Protocol \nNE \nNetwork Element \nNFV  \nNetwork Functions Virtualization \nNFVI  \nNetwork Functions Virtualization Infrastructure \nNIC \nNetwork Interface Controller/Card \nNIST \nNational Institute of Standards and Technology \nNTP \nNetwork Time Protocol \nO&M \nOperation & Maintenance \nOS \nOperating System \nOSI \nOpen Systems Interconnection \nOSPF \nOpen Shortest Path First \nPAT  \nPort Address Translation \nPTP \nPrecision Time protocol \nRIP \nRouting Information Protocol \nROA \nRoute Origin Authorizations \nRPKI \nResource Public Key Infrastructure \nRTR \nRPKI to Router Protocol \nSAML \nSecurity Assertion Markup Language \nSDN \nSEND \nSoftware-Defined Networking \nSecure Neighbor Discovery \nSFTP \nSecure File Transfer Protocol \nSHA \nSecure Hash Algorithm \nSNMP \nSimple Network Management Protocol \nSR-IOV \nSingle Root I/O Virtualization \nSSH \nSecure Shell \nSSID \nService Set Identifier \nSSL \nSecure Sockets Layer \nST \nSecurity Target \nSTP \nSpanning Tree Protocol \nTARP \nTicket-based Address Resolution Protocol \nTFTP \nTrivial File Transfer Protocol \nUNI \nUser Network Interface \nURPF \nUnicast Reverse Path Forwarding \nVIM  \nVirtualized Infrastructure Manager \nVLAN \nVirtual Local Area Network \nVM \nVirtual Machine \nVNF \nVNFM  \nVirtual Network Function \nVirtualized Network Function Manager \nVRF \nVirtual Routing and Forwarding \nVRP \nVirtual Routing Protocol \nWPA \nWi-Fi Protected Access\n\nITSAR No: ITSAR201012512                                                                                     Page 82 of 83 \n \n \nAnnexure III \nList of Submissions \n \nList of Undertakings/Self Declaration of Conformity (SDoC) to be furnished by the OEM for \nIP Routers Security testing submissions. \n \n1. Source code security assurances (against test case 2.3.3)  \n2. Know malware and backdoor check (against test case 2.3.4) \n3. No unused software (against test case 2.3.5)  \n4. No unsupported components (against test case 2.4.2) \n5. Avoidance of Unspecified mode of Access (against test case 2.4.3) \n6. Cryptographic Module Security Assurance 2.6.2) \n7. Cryptographic Algorithms implementation Security Assurance (against test case 2.6.3) \n8. Container image authorization (against test case 3.5.13) \n9. Core Hardware -HBRT (against test case 3.8.5) \n10. Policies for workload placement in Retained data (against test case 3.9.5)\n\nITSAR No: ITSAR201012512                                                                                     Page 83 of 83 \n \nAnnexure IV \nReferences \n \n1) 3GPP TR 33.848-0.11.0, Study on Security Impacts of Virtualization. \n2) 3GPP TS 33.818-17.1.0, Security Assurance Methodology (SECAM) and Security \nAssurance Specification (SCAS) for 3GPP virtualized network products. \n3) CIS_Benchmarks_Password_Policy_Guide_v21.12 \n4) CIS Password Policy Guide \n5) ENISA Recommendation \u201cStandardization in support of the cybersecurity \ncertification\u201d, Dec 2019 \n6) ENISA NFV Security in 5G - Challenges and Best Practices (February 2022) BP-T29 \n7) ENISA Security Aspects of Virtualization (Feb 2017) G-07, PG 37, OS-01, OS-02 \n8) TEC 25848:2022: TSDSI STD T1.3GPP 33.117 17.2.0 V1.2.0 \n9) ONAP- VNF API security requirements, October 2022 \n10) RFC 3871 - Operational Security Requirements for Large Internet Service Provider \n(ISP) IP Network Infrastructure \n11) RFC 8210, RFC 6480, RF 1058, RFC 7868, RFC 4762 \n12) IEEE802.1D, IEEE802.1Q & IEEE802.1w \n13) https://cwe.mitre.org/top25/archive/2022/2022_cwe_top25.html \n14) https://owasp.org/www-project-top-ten/  \n15) https://owasp.org/www-project-api-security/ \n16) https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.140-2 \n17) https://nvd.nist.gov/vuln-metrics/cvss \n18) https://www.rfc-editor.org/info/rfc2698 & rfc8325 \n19) https://www.rfc-editor.org/info/rfc4541 \n20) https://www.rfc-editor.org/info/rfc7513 \n21) https://www.rfc-editor.org/info/rfc5590 \n22) https://www.rfc-editor.org/info/rfc7416 \n23) IEEE 802.1X & https://www.rfc-editor.org/info/rfc6325 \n24) ENISA NFV Security in 5G - Challenges and Best Practices (Feb 2022) \n25) ETSI GS NFV-EVE 005 \n26) ETSI GS NFV-SEC 022 V2.7.1 \n27) ETSI GS NFV SEC 001 V1.1.1 (2014-10)  \n28) ETSI GS NFV-SEC 014 V3.1.1 \n29) ETSI GS NFV-SEC 012 V3.1.1 (2017-01) \n30) ETSI GS NFV-SEC 010 V1.1.1 (2016-04) Section 6.9    \n31) ETSI GS NFV-SEC 002 V1.1.1 \n32) ETSI GS NFV-SEC 003 V1.1.1 Network Functions Virtualization (NFV); NFV Security; \nSecurity and Trust Guidance \n33) NSA-CISA Security Guidance for 5G Cloud Infrastructures Part IV: Ensure Integrity of \nCloud Infrastructure (2021) \n34) GSMA NG.133 Cloud Infrastructure Reference Architecture v1.0 \n35) GSMA NG 126 Ver 3.0 Cloud Infrastructure Reference Model Version 5.0 \n36) GSMA NG 133: GSM Association Non-confidential Official Document NG.133",
+    "requirement_type": "specific",
+    "applicability_tags": [
+      "ip-router"
+    ],
+    "references": [],
+    "page_start": 76,
+    "page_end": 83
+  }
+]

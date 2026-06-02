@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.0.3, pluggy-1.6.0
+rootdir: C:\Users\yugan.dhar\OneDrive - Incedo Technology Solutions Ltd\Documents\PRS Frontend\backend
+configfile: pytest.ini
+plugins: anyio-4.13.0
+collected 90 items
+
+backend\tests\core\test_config.py ..                                     [  2%]
+backend\tests\embeddings\test_cache.py ......                            [  8%]
+backend\tests\embeddings\test_embedder.py ........                       [ 17%]
+backend\tests\embeddings\test_embedding_service.py ......                [ 24%]
+backend\tests\embeddings\test_evaluation.py ...                          [ 27%]
+backend\tests\embeddings\test_models.py .......                          [ 35%]
+backend\tests\embeddings\test_text_builder.py ........                   [ 44%]
+backend\tests\embeddings\test_vector_store.py .......                    [ 52%]
+backend\tests\extraction\test_cleaner.py .........                       [ 62%]
+backend\tests\parsing\test_itsar_adapter.py .......                      [ 70%]
+backend\tests\parsing\test_prs_parser.py ........                        [ 78%]
+backend\tests\parsing\test_prs_pipeline.py .....                         [ 84%]
+backend\tests\schemas\test_assessment_schemas.py ..                      [ 86%]
+backend\tests\schemas\test_document_schemas.py ....                      [ 91%]
+backend\tests\schemas\test_standards_schemas.py ...                      [ 94%]
+backend\tests\standards\test_build_itsar_repository.py ..                [ 96%]
+backend\tests\standards\test_repository.py ...                           [100%]
+
+============================= 90 passed in 2.06s ==============================

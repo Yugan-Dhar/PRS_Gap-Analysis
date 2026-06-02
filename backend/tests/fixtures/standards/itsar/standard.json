@@ -1,0 +1,17 @@
+{
+  "standard": {
+    "code": "ITSAR",
+    "name": "Indian Telecom Security Assurance Requirements",
+    "family": "telecom",
+    "description": "Sample repository fixture"
+  },
+  "versions": [
+    {
+      "standard_code": "ITSAR",
+      "version": "2.0.0",
+      "source_format": "json",
+      "source_path": "data/standards/itsar",
+      "is_active": true
+    }
+  ]
+}

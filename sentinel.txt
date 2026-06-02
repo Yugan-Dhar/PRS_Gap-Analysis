@@ -1,0 +1,1 @@
+C:\Users\yugan.dhar\OneDrive - Incedo Technology Solutions Ltd\Documents\PRS Frontend\backend\tests\embeddings\test_embedding_service.py

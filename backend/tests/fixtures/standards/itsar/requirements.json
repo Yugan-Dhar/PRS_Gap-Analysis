@@ -1,0 +1,22 @@
+[
+  {
+    "id": "req-1",
+    "standard_code": "ITSAR",
+    "standard_version": "2.0.0",
+    "node_id": "node-1",
+    "clause_id": "2.1.1",
+    "title": "Authentication for Product Management and Maintenance interfaces",
+    "body": "The router shall support mutual authentication.",
+    "requirement_type": "common",
+    "applicability_tags": ["router"],
+    "references": [
+      {
+        "type": "standard",
+        "label": "TSDSI STD T1.3GPP 33.117",
+        "locator": "Section 4.2.3.4.4.1"
+      }
+    ],
+    "page_start": 18,
+    "page_end": 18
+  }
+]
